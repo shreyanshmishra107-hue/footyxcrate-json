@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/11/2026, 3:24:26 am",
+  "last_updated": "30/11/2026, 3:34:44 am",
   "events": [
     {
       "id": 6817,
@@ -570,7 +570,7 @@
       "title": "Boston Bruins vs Vancouver Canucks",
       "slug": "Boston-Bruins-vs-Vancouver-Canucks",
       "cat": "Hockey",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "NHL",
         "category": "Hockey",
@@ -590,6 +590,13 @@
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
           "api": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19"
+        },
+        {
+          "id": 2,
+          "title": "PLAYZ TV HD",
+          "type": "m3u8",
+          "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/0bbda68e-37dd-4d98-a77d-c4f0da3a3a5a/master.m3u8",
+          "api": ""
         }
       ]
     },
@@ -598,7 +605,7 @@
       "title": "New Zealand vs India",
       "slug": "New-Zealand-vs-India",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "ICC World Test Championship",
         "category": "Cricket",
@@ -614,23 +621,72 @@
       "streams": [
         {
           "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
+          "api": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7"
+        },
+        {
+          "id": 2,
+          "title": "SONYLIV PPV ENG AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd",
+          "api": "97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4"
+        },
+        {
+          "id": 3,
           "title": "TNT SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
-          "id": 2,
-          "title": "WILLOW S2 - AQ",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd",
-          "api": "28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124"
+          "id": 4,
+          "title": "SONYLIV ENG - AQ",
+          "type": "m3u8",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "api": ""
         },
         {
-          "id": 3,
+          "id": 5,
+          "title": "SONYLIV HIN - AQ",
+          "type": "m3u8",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "api": ""
+        },
+        {
+          "id": 6,
+          "title": "WILLOW S2 - AQ",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd",
+          "api": "bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7"
+        },
+        {
+          "id": 7,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 8,
+          "title": "SONYLIV TAM - AQ",
+          "type": "m3u8",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "api": ""
+        },
+        {
+          "id": 9,
+          "title": "SONYLIV TEL - AQ",
+          "type": "m3u8",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
+          "api": ""
+        },
+        {
+          "id": 10,
+          "title": "SONYLIV KAN - AQ",
+          "type": "m3u8",
+          "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
           "api": ""
         }
       ]
@@ -640,7 +696,7 @@
       "title": "Utah Jazz vs Phoenix Suns",
       "slug": "Utah-Jazz-vs-Phoenix-Suns",
       "cat": "Basketball",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "NBA",
         "category": "Basketball",
@@ -1368,230 +1424,6 @@
         "endTimeIST": "2026-12-25 02:30:00 IST"
       },
       "streams": []
-    },
-    {
-      "id": 6804,
-      "title": "Italy vs Spain",
-      "slug": "Italy-vs-Spain",
-      "cat": "Tennis",
-      "status": "ended",
-      "event": {
-        "name": "Davis Cup | FINAL",
-        "category": "Tennis",
-        "type": "",
-        "logo": "https://r2.thesportsdb.com/images/media/league/badge/i0qscy1672325773.png",
-        "teamA": "Italy",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4707/image",
-        "teamB": "Spain",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4698/image",
-        "startTimeIST": "2026-11-29 19:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "BEIN SPORTS",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "id": 2,
-          "title": "TENNIS TV DE AQ",
-          "type": "mpd",
-          "link": "https://hoast-plm.shop/playztv/links.php?id=tennistv1.mpd",
-          "api": "2b8cd782fe332547063317b3f58de936:98c9c8f4e23e3a7a083d26857d5881ab"
-        },
-        {
-          "id": 3,
-          "title": "TSN SPORTS AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ]
-    },
-    {
-      "id": 6807,
-      "title": "Cincinnati Bengals vs New Orleans Saints",
-      "slug": "Cincinnati-Bengals-vs-New-Orleans-Saints",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Cincinnati Bengals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4416/image",
-        "teamB": "New Orleans Saints",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
-        "startTimeIST": "2026-11-29 23:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "NFL GAMEPASS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnnv0z9zz5/out/v1/0d00f708db3246bda5e41540eec8b4eb/cenc.mpd",
-          "api": "d56d89908fe81324c51a44c106baad69:801480cc4ce5666e2fb2e216ab7660b3"
-        },
-        {
-          "id": 2,
-          "title": "FHD STREAM",
-          "type": "m3u8",
-          "link": "https://messi.damitv.st/live-hls/channel/nfl/2026-11-29/no-cin_540p/playlist.m3u8?tk=SluiuRYSL1m17momq9YhGw&e=1796025998",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 6808,
-      "title": "Houston Texans vs Baltimore Ravens",
-      "slug": "Houston-Texans-vs-Baltimore-Ravens",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Houston Texans",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "teamB": "Baltimore Ravens",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-        "startTimeIST": "2026-11-29 23:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "NFL GAMEPASS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1rpi9nzhm/out/v1/8409c6023d8a4cc1b6bd0c243d38b6de/cenc.mpd",
-          "api": "6f2152e96ac20c46838db6b6ac32b32c:9ceb16a9f607a899130ff12fab2d7284"
-        }
-      ]
-    },
-    {
-      "id": 6809,
-      "title": "Indianapolis Colts vs New York Giants",
-      "slug": "Indianapolis-Colts-vs-New-York-Giants",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Indianapolis Colts",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4421/image",
-        "teamB": "New York Giants",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-        "startTimeIST": "2026-11-29 23:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "NFL GAMEPASS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a60gqxbdhp/out/v1/d550260c3b9147a7a2dd6070746dae75/cenc.mpd",
-          "api": "836d0f78905c5f72c4c2d60e8d07ef88:1283821123a79b25fe012da1c27a3beb"
-        }
-      ]
-    },
-    {
-      "id": 6810,
-      "title": "Jacksonville Jaguars vs Tennessee Titans",
-      "slug": "Jacksonville-Jaguars-vs-Tennessee-Titans",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Jacksonville Jaguars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4386/image",
-        "teamB": "Tennessee Titans",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4431/image",
-        "startTimeIST": "2026-11-29 23:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "NFL GAMEPASS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qmkjdbmwwo/out/v1/9a41d66f8b4341feb39cb0694fb20a12/cenc.mpd",
-          "api": "7828b7e9c559c980b41ea940645fb85d:19596a0451211010a69c7c9f1f4a2b53"
-        }
-      ]
-    },
-    {
-      "id": 6811,
-      "title": "Miami Dolphins vs New York Jets",
-      "slug": "Miami-Dolphins-vs-New-York-Jets",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Miami Dolphins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "teamB": "New York Jets",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-        "startTimeIST": "2026-11-29 23:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "NFL GAMEPASS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n79exbvtuc/out/v1/cde9fe88dba74da48962cd9cdd457286/cenc.mpd",
-          "api": "55d99d57a6e72cc019b30f5f1ce33f0b:ee5e001597d32175c712358f07c22a12"
-        },
-        {
-          "id": 2,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ]
-    },
-    {
-      "id": 6812,
-      "title": "Minnesota Vikings vs Atlanta Falcons",
-      "slug": "Minnesota-Vikings-vs-Atlanta-Falcons",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Minnesota Vikings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamB": "Atlanta Falcons",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-        "startTimeIST": "2026-11-29 23:30:00 IST",
-        "endTimeIST": "2026-11-30 03:00:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "NFL GAMEPASS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ddxjv5knsf/out/v1/bcdeb709fd3a49debeee56d28534daef/cenc.mpd",
-          "api": "dd7f6a2b40cded8b8a70cc7f4aad68fe:0d1a29e3864f581fd23ec38e9ebc4c08"
-        }
-      ]
     }
   ]
 }
