@@ -1,194 +1,6 @@
 {
-  "last_updated": "29/11/2026, 5:31:42 am",
+  "last_updated": "29/11/2026, 11:21:26 am",
   "events": [
-    {
-      "id": 3790,
-      "title": "Formula 1",
-      "slug": "Formula-1-vs-Formula",
-      "cat": "Motorsport",
-      "status": "live",
-      "event": {
-        "name": "Formula 1",
-        "category": "Motorsport",
-        "type": "",
-        "logo": "https://logodownload.org/wp-content/uploads/2016/11/formula-1-logo-0.png",
-        "teamA": "Formula 1",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUIVWXAnm1ANXZZKjCXqoFyoZsftoMdlUOU2WAXKhzQ&s=10",
-        "teamB": "Formula 1",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUIVWXAnm1ANXZZKjCXqoFyoZsftoMdlUOU2WAXKhzQ&s=10",
-        "startTimeIST": "2026-11-28 23:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "api": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
-        },
-        {
-          "id": 2,
-          "title": "SKY SPORTS F1 DE AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd",
-          "api": "0d7d09d646a2a4edd51b87563abe77a3:a1e63461298a129daa947f42cbad4aa2"
-        },
-        {
-          "id": 3,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "id": 4,
-          "title": "Sportv 3 BR - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
-          "api": "902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3"
-        },
-        {
-          "id": 5,
-          "title": "CANAL5 FHD",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
-          "api": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4"
-        },
-        {
-          "id": 6,
-          "title": "AUVIO SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://C9851Ec-rbm-hilv-fsly.cdn.redbee.live/L5/cd1fd9ab/5b82531f.isml/.mpd?t=2026-11-28T17:48:00.000",
-          "api": "0d5077c4da0c4a0489264261ddf4c16a:6bcf2f3f8db620d8b26e8283f8a70e18"
-        },
-        {
-          "id": 7,
-          "title": "SETANTA SPORTS AQ",
-          "type": "m3u8",
-          "link": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
-          "api": ""
-        },
-        {
-          "id": 8,
-          "title": "FORMULA 1 FHD",
-          "type": "m3u8",
-          "link": "https://admin2.formaturamaxi.com.br/f1.m3u8",
-          "api": ""
-        },
-        {
-          "id": 9,
-          "title": "Sportscast FHD",
-          "type": "m3u8",
-          "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/10aebb0b-9c74-4664-abd9-acc9085c27e8/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 10,
-          "title": "SKY SPORTS HD",
-          "type": "m3u8",
-          "link": "https://edgestream3.pro/hls/hbfkazbkaznc49.m3u8?",
-          "api": ""
-        },
-        {
-          "id": 11,
-          "title": "RUSSIAN FEED",
-          "type": "m3u8",
-          "link": "https://bl.rutube.ru/livestream/a1fd78e2a2feb33f0fef612d1e89d2fb/index.m3u8?s=dZh7JGBoPLF3dWOFCuCQ7Q&e=1785073158&scheme=https",
-          "api": ""
-        },
-        {
-          "id": 12,
-          "title": "ELEVEN SPORTS",
-          "type": "mpd",
-          "link": "https://r.e.blueonline.tv/l/tvsmart/live/eds/Eleven_Sport_1/DHD/Manifest.mpd",
-          "api": "69021095220f3c0eae9bc24215fd692b:eb58cfe0458ed0b48f7351fa3393ad59"
-        }
-      ]
-    },
-    {
-      "id": 1253,
-      "title": "KABAYEL vs HYSA",
-      "slug": "KABAYEL-vs-HYSA",
-      "cat": "Boxing",
-      "status": "live",
-      "event": {
-        "name": "QUEENSBERRY",
-        "category": "Boxing",
-        "type": "",
-        "logo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
-        "teamA": "KABAYEL",
-        "teamAFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
-        "teamB": "HYSA",
-        "teamBFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
-        "startTimeIST": "2026-11-28 23:30:00 IST",
-        "endTimeIST": "2026-11-29 10:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 1252,
-      "title": "Ozcan vs Afakir",
-      "slug": "Ozcan-vs-Afakir",
-      "cat": "Boxing",
-      "status": "live",
-      "event": {
-        "name": "GLORY RIVALS",
-        "category": "Boxing",
-        "type": "",
-        "logo": "https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "teamA": "Ozcan",
-        "teamAFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "teamB": "Afakir",
-        "teamBFlag": "https://glory.pinkyellow.network/cache/containers/files/news/glory-28-paris-rico-verhoeven-pre-fight-interview/thumbnail.jpg/d205884f70644c9683208c6493347946.webp",
-        "startTimeIST": "2026-11-29 00:30:00 IST",
-        "endTimeIST": "2026-11-29 07:30:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "GLORY",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/7hggjh4lik/out/v1/59001e970ee042d3808eca86ca255310/cenc.mpd",
-          "api": "1647b6ecdbd39db5ad18bbbb2287814e:2c18fd2e15cb13c931600e378ab17aa2"
-        }
-      ]
-    },
-    {
-      "id": 6552,
-      "title": "Vegas Golden Knights vs Montréal Canadiens",
-      "slug": "Vegas-Golden-Knights-vs-Montréal-Canadiens",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Vegas Golden Knights",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/257523/image",
-        "teamB": "Montréal Canadiens",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3690/image",
-        "startTimeIST": "2026-11-29 02:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "api": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
-        },
-        {
-          "id": 2,
-          "title": "Sky Sport Mix - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        }
-      ]
-    },
     {
       "id": 1236,
       "title": "New Zealand vs India",
@@ -217,62 +29,97 @@
         },
         {
           "id": 2,
+          "title": "PRIME ENGLISH",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ytedwlmfmu/out/v1/46d8f424c9fb434493a36fd0723c79cc/cenc.mpd",
+          "api": "8b0bfabddc868dc016c128cb56e73fb9:d6b586cdd03fc15d134bb412c2d0f8e3"
+        },
+        {
+          "id": 3,
           "title": "TNT SPORTS - AQ",
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
         },
         {
-          "id": 3,
+          "id": 4,
+          "title": "PRIME HINDI",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwofc4xchl/out/v1/f2f030885f6849579314204d300aeab4/cenc.mpd",
+          "api": "acc1325a5ada1a650a409ad7b8e2bd1d:09beddbbcd157542c53bd38f2043d9aa"
+        },
+        {
+          "id": 5,
+          "title": "PRIME TAMIL",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9wbu1gvju5/out/v1/77e51e785c4544f889e99d863ba9beec/cenc.mpd",
+          "api": "0e62ab403cf08246381e705a11db2b2e:cbaad9e000faa2e58e69852e770dcffd"
+        },
+        {
+          "id": 6,
+          "title": "PRIME TELUGU",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dcccmd6odv/out/v1/c529641655e94695a3e3af42ab093b4c/cenc.mpd",
+          "api": "80ce3c8a36fa82b4ee1ddc32b65cb064:c1202dcf635aa878752a7f6d7fa91165"
+        },
+        {
+          "id": 7,
+          "title": "PRIME KANNADA",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dcs3p7yzmv/out/v1/ba85dffdccc149a6b8fbb883efda078b/cenc.mpd",
+          "api": "bc2bbe11d2996a997bfdf695a4e77d2e:1523a7321c2fbf656ce602f87c929e9"
+        },
+        {
+          "id": 8,
           "title": "SONYLIV ENG - AQ",
           "type": "m3u8",
           "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
           "api": ""
         },
         {
-          "id": 4,
+          "id": 9,
           "title": "WILLOW S2 - AQ",
           "type": "mpd",
           "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd",
           "api": "28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124"
         },
         {
-          "id": 5,
+          "id": 10,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
           "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "api": ""
         },
         {
-          "id": 6,
+          "id": 11,
           "title": "TEN SPORTS HD",
           "type": "m3u8",
           "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "api": ""
         },
         {
-          "id": 7,
+          "id": 12,
           "title": "SONYLIV HIN - AQ",
           "type": "m3u8",
           "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
           "api": ""
         },
         {
-          "id": 8,
+          "id": 13,
           "title": "SONYLIV TAM - AQ",
           "type": "m3u8",
           "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
           "api": ""
         },
         {
-          "id": 9,
+          "id": 14,
           "title": "SONYLIV TEL - AQ",
           "type": "m3u8",
           "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
           "api": ""
         },
         {
-          "id": 10,
+          "id": 15,
           "title": "SONYLIV KAN - AQ",
           "type": "m3u8",
           "link": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795944637~acl=/*~id=27960741087317677528212976949345~hmac=0435ef8b67b139ac48f7b43469fc061e58ef9638f9c8e96d9d6c5d62b1e94d0b",
@@ -281,64 +128,9 @@
       ]
     },
     {
-      "id": 4560,
-      "title": "Washington Wizards vs Orlando Magic",
-      "slug": "Washington-Wizards-vs-Orlando-Magic",
-      "cat": "Basketball",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Washington Wizards",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-        "teamB": "Orlando Magic",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3437/image",
-        "startTimeIST": "2026-11-29 03:30:00 IST",
-        "endTimeIST": "2026-11-29 06:30:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "Sky Top Event- AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "id": 2,
-          "title": "FHD STREAM",
-          "type": "m3u8",
-          "link": "https://www.rtmpcdn.com/live/381d9e69-dfab-4c0e-9ef4-ce5ed5735e28.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 6553,
-      "title": "Charlotte Hornets vs Brooklyn Nets",
-      "slug": "Charlotte-Hornets-vs-Brooklyn-Nets",
-      "cat": "Basketball",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Charlotte Hornets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3430/image",
-        "teamB": "Brooklyn Nets",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3436/image",
-        "startTimeIST": "2026-11-29 04:30:00 IST",
-        "endTimeIST": "2026-11-29 07:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6554,
-      "title": "Florida Panthers vs Tampa Bay Lightning",
-      "slug": "Florida-Panthers-vs-Tampa-Bay-Lightning",
+      "id": 6568,
+      "title": "Seattle Kraken vs Edmonton Oilers",
+      "slug": "Seattle-Kraken-vs-Edmonton-Oilers",
       "cat": "Hockey",
       "status": "live",
       "event": {
@@ -346,139 +138,11 @@
         "category": "Hockey",
         "type": "",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Florida Panthers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-        "teamB": "Tampa Bay Lightning",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
-        "startTimeIST": "2026-11-29 04:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 4672,
-      "title": "FC Cincinnati vs Nashville SC",
-      "slug": "FC-Cincinnati-vs-Nashville-SC",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "FC Cincinnati",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/215167/image",
-        "teamB": "Nashville SC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/337612/image",
-        "startTimeIST": "2026-11-29 05:00:00 IST",
-        "endTimeIST": "2026-11-29 07:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4673,
-      "title": "Botafogo vs Bahia",
-      "slug": "Botafogo-vs-Bahia",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Campeonato Brasileiro Série A",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/325/image/dark",
-        "teamA": "Botafogo",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1958/image",
-        "teamB": "Bahia",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1955/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": "2026-11-29 07:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "PREMIERE BR - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd?",
-          "api": "56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3"
-        }
-      ]
-    },
-    {
-      "id": 6555,
-      "title": "Carolina Hurricanes vs Ottawa Senators",
-      "slug": "Carolina-Hurricanes-vs-Ottawa-Senators",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Carolina Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3680/image",
-        "teamB": "Ottawa Senators",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3700/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6556,
-      "title": "Detroit Red Wings vs Nashville Predators",
-      "slug": "Detroit-Red-Wings-vs-Nashville-Predators",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Detroit Red Wings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3685/image",
-        "teamB": "Nashville Predators",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6557,
-      "title": "New Jersey Devils vs Winnipeg Jets",
-      "slug": "New-Jersey-Devils-vs-Winnipeg-Jets",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "New Jersey Devils",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3704/image",
-        "teamB": "Winnipeg Jets",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3676/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6558,
-      "title": "New York Rangers vs Calgary Flames",
-      "slug": "New-York-Rangers-vs-Calgary-Flames",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "New York Rangers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3701/image",
-        "teamB": "Calgary Flames",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3679/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
+        "teamA": "Seattle Kraken",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
+        "teamB": "Edmonton Oilers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
+        "startTimeIST": "2026-11-29 08:30:00 IST",
         "endTimeIST": ""
       },
       "streams": [
@@ -495,335 +159,22 @@
           "type": "mpd",
           "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
           "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        },
+        {
+          "id": 3,
+          "title": "SD STREAM",
+          "type": "m3u8",
+          "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/00ca0f63-f246-49d7-ae70-ee4d7ea1f816/master.m3u8",
+          "api": ""
         }
       ]
-    },
-    {
-      "id": 6559,
-      "title": "Pittsburgh Penguins vs Toronto Maple Leafs",
-      "slug": "Pittsburgh-Penguins-vs-Toronto-Maple-Leafs",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Pittsburgh Penguins",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3697/image",
-        "teamB": "Toronto Maple Leafs",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6560,
-      "title": "St. Louis Blues vs Washington Capitals",
-      "slug": "St.-Louis-Blues-vs-Washington-Capitals",
-      "cat": "Hockey",
-      "status": "live",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "St. Louis Blues",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3695/image",
-        "teamB": "Washington Capitals",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3691/image",
-        "startTimeIST": "2026-11-29 05:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6561,
-      "title": "Philadelphia Flyers vs New York Islanders",
-      "slug": "Philadelphia-Flyers-vs-New-York-Islanders",
-      "cat": "Hockey",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Philadelphia Flyers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3699/image",
-        "teamB": "New York Islanders",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3703/image",
-        "startTimeIST": "2026-11-29 06:00:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 5500,
-      "title": "Atlas FC vs CD Toluca",
-      "slug": "Atlas-FC-vs-CD-Toluca",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Liga MX, Apertura",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-        "teamA": "Atlas FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/1949/image",
-        "teamB": "CD Toluca",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/1931/image",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": "2026-11-29 08:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6798,
-      "title": "Brisbane Heat Women vs Perth Scorchers Women",
-      "slug": "Brisbane-Heat-Women-vs-Perth-Scorchers-Women",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Big Bash League",
-        "category": "Cricket",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image/dark",
-        "teamA": "Brisbane Heat Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/274884/image",
-        "teamB": "Perth Scorchers Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/274890/image",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6562,
-      "title": "Chicago Bulls vs Indiana Pacers",
-      "slug": "Chicago-Bulls-vs-Indiana-Pacers",
-      "cat": "Basketball",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Chicago Bulls",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3409/image",
-        "teamB": "Indiana Pacers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3419/image",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": "2026-11-29 09:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6563,
-      "title": "Dallas Stars vs Utah Mammoth",
-      "slug": "Dallas-Stars-vs-Utah-Mammoth",
-      "cat": "Hockey",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Dallas Stars",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3684/image",
-        "teamB": "Utah Mammoth",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/530472/image",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 1254,
-      "title": "Henry Cejudo vs Song Yadong",
-      "slug": "Henry-Cejudo-vs-Song-Yadong",
-      "cat": "Mixed Martial Arts",
-      "status": "upcoming",
-      "event": {
-        "name": "RAF 15",
-        "category": "Mixed Martial Arts",
-        "type": "",
-        "logo": "https://rafinsider.com/wp-content/uploads/2026/06/cropped-raf-logo.png",
-        "teamA": "Henry Cejudo",
-        "teamAFlag": "https://rafinsider.com/wp-content/uploads/2026/06/cropped-raf-logo.png",
-        "teamB": "Song Yadong",
-        "teamBFlag": "https://rafinsider.com/wp-content/uploads/2026/06/cropped-raf-logo.png",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": "2026-11-29 13:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6564,
-      "title": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "slug": "Milwaukee-Bucks-vs-Oklahoma-City-Thunder",
-      "cat": "Basketball",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Milwaukee Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "teamB": "Oklahoma City Thunder",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3418/image",
-        "startTimeIST": "2026-11-29 06:30:00 IST",
-        "endTimeIST": "2026-11-29 09:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6565,
-      "title": "Houston Rockets vs Philadelphia 76ers",
-      "slug": "Houston-Rockets-vs-Philadelphia-76ers",
-      "cat": "Basketball",
-      "status": "upcoming",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Houston Rockets",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3412/image",
-        "teamB": "Philadelphia 76ers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-        "startTimeIST": "2026-11-29 07:00:00 IST",
-        "endTimeIST": "2026-11-29 10:00:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 4674,
-      "title": "Los Angeles FC vs St.Louis City",
-      "slug": "Los-Angeles-FC-vs-St.Louis-City",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Los Angeles FC",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/274650/image",
-        "teamB": "St.Louis City",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/407803/image",
-        "startTimeIST": "2026-11-29 07:00:00 IST",
-        "endTimeIST": "2026-11-29 09:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6566,
-      "title": "Colorado Avalanche vs San Jose Sharks",
-      "slug": "Colorado-Avalanche-vs-San-Jose-Sharks",
-      "cat": "Hockey",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Colorado Avalanche",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3682/image",
-        "teamB": "San Jose Sharks",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3696/image",
-        "startTimeIST": "2026-11-29 07:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6567,
-      "title": "Los Angeles Kings vs Anaheim Ducks",
-      "slug": "Los-Angeles-Kings-vs-Anaheim-Ducks",
-      "cat": "Hockey",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Los Angeles Kings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3688/image",
-        "teamB": "Anaheim Ducks",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3675/image",
-        "startTimeIST": "2026-11-29 07:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 4675,
-      "title": "Wellington Phoenix vs Adelaide United",
-      "slug": "Wellington-Phoenix-vs-Adelaide-United",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "A-League Men",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-        "teamA": "Wellington Phoenix",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/7568/image",
-        "teamB": "Adelaide United",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-        "startTimeIST": "2026-11-29 07:30:00 IST",
-        "endTimeIST": "2026-11-29 09:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6568,
-      "title": "Seattle Kraken vs Edmonton Oilers",
-      "slug": "Seattle-Kraken-vs-Edmonton-Oilers",
-      "cat": "Hockey",
-      "status": "upcoming",
-      "event": {
-        "name": "NHL",
-        "category": "Hockey",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-        "teamA": "Seattle Kraken",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-        "teamB": "Edmonton Oilers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
-        "startTimeIST": "2026-11-29 08:30:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 4676,
-      "title": "Portland Timbers vs FC Dallas",
-      "slug": "Portland-Timbers-vs-FC-Dallas",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "MLS",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Portland Timbers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22007/image",
-        "teamB": "FC Dallas",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2512/image",
-        "startTimeIST": "2026-11-29 09:00:00 IST",
-        "endTimeIST": "2026-11-29 11:20:00 IST"
-      },
-      "streams": []
     },
     {
       "id": 6799,
       "title": "Adelaide Strikers Women vs Hobart Hurricanes Women",
       "slug": "Adelaide-Strikers-Women-vs-Hobart-Hurricanes-Women",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Women's Big Bash League",
         "category": "Cricket",
@@ -836,7 +187,43 @@
         "startTimeIST": "2026-11-29 10:00:00 IST",
         "endTimeIST": ""
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nb14sjgwkq/out/v1/b20e9c4b2b3f4f13a89fdb1df6f1a87a/cenc.mpd",
+          "api": "5529556916ecaacca4fc0be87c6fb2e6:8426e4dba52832a2ef3072e8ec743f37"
+        },
+        {
+          "id": 2,
+          "title": "SKY CRICKET - AQ",
+          "type": "m3u8",
+          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "WILLOW HD",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        },
+        {
+          "id": 4,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "FANCODE [IND]",
+          "type": "m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4250426_english_hls_755ab186bb6096_1ta-di_h264/index.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3931,
@@ -928,6 +315,26 @@
           "api": ""
         }
       ]
+    },
+    {
+      "id": 6802,
+      "title": "MotoGP",
+      "slug": "MotoGP",
+      "cat": "Motorsport",
+      "status": "upcoming",
+      "event": {
+        "name": "MotoGP",
+        "category": "Motorsport",
+        "type": "",
+        "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiy9chJNhw1XEU4gM-u6aLV0OGAHC38TO344gN3HFWqeOk5068zqJsQOYTyud9BoDV44JPX0pT2Jr7iVFa-IHUrB80G5N76Q_jUG9qiKNF5Wehb0-DqS6tQ46OpeQFfPfq_K-6icHx6-EZxHj-9cTG5WaqhPNQcqeIOba-XGnMg7ybLyKfEIkFUH5iUg8/s1600/1000009835.png",
+        "teamA": "MotoGP",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg",
+        "teamB": "MotoGP",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHudrhyphenhyphenOGNuEpCmd8k8vfTaJ7hTqEb6GemloDedieYFrvM5MJz639vioDvQnlHGBhvxsNBHSLg2ICSGot7LWGA2PDZqoc3W_A3Yu002I5JGUeQgTCG_UFhDRPSJr2E1blnBokZvTYkB6B2nJVeeUy6s28sW-XHRZzCW_J6SOGpaoXx0LB-CH-9iTf1ebc/s1600/1000009837.jpg",
+        "startTimeIST": "2026-11-29 14:30:00 IST",
+        "endTimeIST": "2026-11-29 21:00:00 IST"
+      },
+      "streams": []
     },
     {
       "id": 1884,
@@ -1166,6 +573,46 @@
       "streams": []
     },
     {
+      "id": 6800,
+      "title": "Player Championship FINAL",
+      "slug": "Player-Championship-FINAL",
+      "cat": "Darts",
+      "status": "upcoming",
+      "event": {
+        "name": "Player Championship FINAL",
+        "category": "Darts",
+        "type": "",
+        "logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamA": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamB": "Darts",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTimeIST": "2026-11-29 18:30:00 IST",
+        "endTimeIST": "2026-11-29 22:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 6801,
+      "title": "UK Championship",
+      "slug": "UK-Championship",
+      "cat": "Snooker",
+      "status": "upcoming",
+      "event": {
+        "name": "UK Championship",
+        "category": "Snooker",
+        "type": "",
+        "logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamA": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamB": "SNOOKER",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "startTimeIST": "2026-11-29 18:30:00 IST",
+        "endTimeIST": ""
+      },
+      "streams": []
+    },
+    {
       "id": 4037,
       "title": "Scotland vs Argentina",
       "slug": "Scotland-vs-Argentina",
@@ -1242,6 +689,26 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/370834/image",
         "startTimeIST": "2026-11-29 19:30:00 IST",
         "endTimeIST": "2026-11-29 21:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 6804,
+      "title": "Italy vs Spain",
+      "slug": "Italy-vs-Spain",
+      "cat": "Tennis",
+      "status": "upcoming",
+      "event": {
+        "name": "Davis Cup | FINAL",
+        "category": "Tennis",
+        "type": "",
+        "logo": "https://r2.thesportsdb.com/images/media/league/badge/i0qscy1672325773.png",
+        "teamA": "Italy",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4707/image",
+        "teamB": "Spain",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4698/image",
+        "startTimeIST": "2026-11-29 19:30:00 IST",
+        "endTimeIST": ""
       },
       "streams": []
     },
@@ -1462,6 +929,26 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/55603/image",
         "startTimeIST": "2026-11-29 21:30:00 IST",
         "endTimeIST": "2026-11-29 23:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 6803,
+      "title": "Formula 1",
+      "slug": "Formula-1-vs-Formula",
+      "cat": "Motorsport",
+      "status": "upcoming",
+      "event": {
+        "name": "Formula 1",
+        "category": "Motorsport",
+        "type": "",
+        "logo": "https://logodownload.org/wp-content/uploads/2016/11/formula-1-logo-0.png",
+        "teamA": "Formula 1",
+        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUIVWXAnm1ANXZZKjCXqoFyoZsftoMdlUOU2WAXKhzQ&s=10",
+        "teamB": "Formula 1",
+        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaUIVWXAnm1ANXZZKjCXqoFyoZsftoMdlUOU2WAXKhzQ&s=10",
+        "startTimeIST": "2026-11-29 21:30:00 IST",
+        "endTimeIST": "2026-11-30 02:30:00 IST"
       },
       "streams": []
     },
@@ -2006,6 +1493,26 @@
       "streams": []
     },
     {
+      "id": 6805,
+      "title": "South Africa vs Bangladesh",
+      "slug": "South-Africa-vs-Bangladesh",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "One Day International",
+        "category": "Cricket",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",
+        "teamA": "South Africa",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+        "teamB": "Bangladesh",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187744/image",
+        "startTimeIST": "2026-12-01 17:00:00 IST",
+        "endTimeIST": ""
+      },
+      "streams": []
+    },
+    {
       "id": 3894,
       "title": "NXT",
       "slug": "NXT",
@@ -2286,9 +1793,9 @@
       "streams": []
     },
     {
-      "id": 4671,
-      "title": "Philadelphia Union vs New England Revolution",
-      "slug": "Philadelphia-Union-vs-New-England-Revolution",
+      "id": 4676,
+      "title": "Portland Timbers vs FC Dallas",
+      "slug": "Portland-Timbers-vs-FC-Dallas",
       "cat": "Football",
       "status": "ended",
       "event": {
@@ -2296,20 +1803,34 @@
         "category": "Football",
         "type": "",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-        "teamA": "Philadelphia Union",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/39833/image",
-        "teamB": "New England Revolution",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2511/image",
-        "startTimeIST": "2026-11-29 03:00:00 IST",
-        "endTimeIST": "2026-11-29 05:20:00 IST"
+        "teamA": "Portland Timbers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22007/image",
+        "teamB": "FC Dallas",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2512/image",
+        "startTimeIST": "2026-11-29 09:00:00 IST",
+        "endTimeIST": "2026-11-29 11:20:00 IST"
       },
       "streams": [
         {
           "id": 1,
-          "title": "PlayZ TV Live",
-          "type": "m3u8",
-          "link": "https://live3979.zundrixmediapipeline.com/live/channel8.m3u8",
-          "api": ""
+          "title": "TSN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "id": 2,
+          "title": "FOX SPORTS AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tmpzbbdj9y/out/v1/962736723a534ba294e7592fef49827b/cenc.mpd",
+          "api": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
+        },
+        {
+          "id": 3,
+          "title": "FOX DEPORTES AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "api": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
         }
       ]
     }
