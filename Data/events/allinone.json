@@ -1,5 +1,5 @@
 {
-  "last_updated": "30/11/2026, 6:52:59 pm",
+  "last_updated": "30/11/2026, 6:56:28 pm",
   "events": [
     {
       "id": 6794,
@@ -153,7 +153,7 @@
       "title": "Al Jabalin vs Al-Ittihad",
       "slug": "Al-Jabalin-vs-Al-Ittihad",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "King's Cup",
         "category": "Football",
@@ -173,7 +173,7 @@
       "title": "Al Orobah vs Al-Okhdood",
       "slug": "Al-Orobah-vs-Al-Okhdood",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "King's Cup",
         "category": "Football",
@@ -1163,26 +1163,6 @@
       "streams": []
     },
     {
-      "id": 7960,
-      "title": "Australia U17 vs Senegal U17",
-      "slug": "Australia-U17-vs-Senegal-U17",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "U17 World Championship",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "teamA": "Australia U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/22578/image",
-        "teamB": "Senegal U17",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
-        "startTimeIST": "2026-12-01 18:00:00 IST",
-        "endTimeIST": "2026-12-01 20:20:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 7967,
       "title": "Australia U17 vs Senegal U17",
       "slug": "Australia-U17-vs-Senegal-U17",
@@ -1203,9 +1183,9 @@
       "streams": []
     },
     {
-      "id": 7961,
-      "title": "Mali U17 vs Dominican Republic U17",
-      "slug": "Mali-U17-vs-Dominican-Republic-U17",
+      "id": 7974,
+      "title": "Australia U17 vs Senegal U17",
+      "slug": "Australia-U17-vs-Senegal-U17",
       "cat": "Football",
       "status": "upcoming",
       "event": {
@@ -1213,10 +1193,10 @@
         "category": "Football",
         "type": "",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-        "teamA": "Mali U17",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/203876/image",
-        "teamB": "Dominican Republic U17",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/316489/image",
+        "teamA": "Australia U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/22578/image",
+        "teamB": "Senegal U17",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/323076/image",
         "startTimeIST": "2026-12-01 18:00:00 IST",
         "endTimeIST": "2026-12-01 20:20:00 IST"
       },
@@ -1243,7 +1223,27 @@
       "streams": []
     },
     {
-      "id": 7962,
+      "id": 7975,
+      "title": "Mali U17 vs Dominican Republic U17",
+      "slug": "Mali-U17-vs-Dominican-Republic-U17",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "U17 World Championship",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
+        "teamA": "Mali U17",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/203876/image",
+        "teamB": "Dominican Republic U17",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/316489/image",
+        "startTimeIST": "2026-12-01 18:00:00 IST",
+        "endTimeIST": "2026-12-01 20:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 7969,
       "title": "South Korea U17 vs Japan U17",
       "slug": "South-Korea-U17-vs-Japan-U17",
       "cat": "Football",
@@ -1263,7 +1263,7 @@
       "streams": []
     },
     {
-      "id": 7969,
+      "id": 7976,
       "title": "South Korea U17 vs Japan U17",
       "slug": "South-Korea-U17-vs-Japan-U17",
       "cat": "Football",
@@ -1303,7 +1303,7 @@
       "streams": []
     },
     {
-      "id": 7963,
+      "id": 7970,
       "title": "Serbia U17 vs China U17",
       "slug": "Serbia-U17-vs-China-U17",
       "cat": "Football",
@@ -1323,7 +1323,7 @@
       "streams": []
     },
     {
-      "id": 7970,
+      "id": 7977,
       "title": "Serbia U17 vs China U17",
       "slug": "Serbia-U17-vs-China-U17",
       "cat": "Football",
@@ -2003,7 +2003,7 @@
       "streams": []
     },
     {
-      "id": 7964,
+      "id": 7971,
       "title": "Inter vs Genoa",
       "slug": "Inter-vs-Genoa",
       "cat": "Football",
@@ -2023,7 +2023,7 @@
       "streams": []
     },
     {
-      "id": 7971,
+      "id": 7978,
       "title": "Inter vs Genoa",
       "slug": "Inter-vs-Genoa",
       "cat": "Football",
@@ -2274,47 +2274,47 @@
       "streams": []
     },
     {
-      "id": 7966,
-      "title": "Chelsea vs Crystal Palace",
-      "slug": "Chelsea-vs-Crystal-Palace",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Premier League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "teamB": "Crystal Palace",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "startTimeIST": "2026-12-03 01:00:00 IST",
-        "endTimeIST": "2026-12-03 03:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 7972,
-      "title": "Chelsea vs Crystal Palace",
-      "slug": "Chelsea-vs-Crystal-Palace",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Premier League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "teamB": "Crystal Palace",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "startTimeIST": "2026-12-03 01:00:00 IST",
-        "endTimeIST": "2026-12-03 03:20:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 7973,
+      "title": "Chelsea vs Crystal Palace",
+      "slug": "Chelsea-vs-Crystal-Palace",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Premier League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "teamB": "Crystal Palace",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "startTimeIST": "2026-12-03 01:00:00 IST",
+        "endTimeIST": "2026-12-03 03:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 7979,
+      "title": "Chelsea vs Crystal Palace",
+      "slug": "Chelsea-vs-Crystal-Palace",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Premier League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "teamB": "Crystal Palace",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "startTimeIST": "2026-12-03 01:00:00 IST",
+        "endTimeIST": "2026-12-03 03:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 7980,
       "title": "Chelsea vs Crystal Palace",
       "slug": "Chelsea-vs-Crystal-Palace",
       "cat": "Football",
