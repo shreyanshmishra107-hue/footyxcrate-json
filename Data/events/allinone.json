@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/12/2026, 9:25:53 am",
+  "last_updated": "1/12/2026, 9:31:04 am",
   "events": [
     {
       "id": 1236,
@@ -80,46 +80,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3681/image",
         "startTimeIST": "2026-12-01 06:00:00 IST",
         "endTimeIST": ""
-      },
-      "streams": []
-    },
-    {
-      "id": 6941,
-      "title": "Dallas Mavericks vs Boston Celtics",
-      "slug": "Dallas-Mavericks-vs-Boston-Celtics",
-      "cat": "Basketball",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Dallas Mavericks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
-        "teamB": "Boston Celtics",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
-        "startTimeIST": "2026-12-01 06:30:00 IST",
-        "endTimeIST": "2026-12-01 09:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 6942,
-      "title": "Milwaukee Bucks vs San Antonio Spurs",
-      "slug": "Milwaukee-Bucks-vs-San-Antonio-Spurs",
-      "cat": "Basketball",
-      "status": "live",
-      "event": {
-        "name": "NBA",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-        "teamA": "Milwaukee Bucks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
-        "teamB": "San Antonio Spurs",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-        "startTimeIST": "2026-12-01 06:30:00 IST",
-        "endTimeIST": "2026-12-01 09:30:00 IST"
       },
       "streams": []
     },
@@ -1151,7 +1111,7 @@
       "streams": []
     },
     {
-      "id": 9017,
+      "id": 9023,
       "title": "Inter vs Genoa",
       "slug": "Inter-vs-Genoa",
       "cat": "Football",
@@ -1171,7 +1131,7 @@
       "streams": []
     },
     {
-      "id": 9020,
+      "id": 9026,
       "title": "Inter vs Genoa",
       "slug": "Inter-vs-Genoa",
       "cat": "Football",
@@ -1422,7 +1382,7 @@
       "streams": []
     },
     {
-      "id": 9019,
+      "id": 9025,
       "title": "Chelsea vs Crystal Palace",
       "slug": "Chelsea-vs-Crystal-Palace",
       "cat": "Football",
@@ -1442,7 +1402,7 @@
       "streams": []
     },
     {
-      "id": 9021,
+      "id": 9027,
       "title": "Chelsea vs Crystal Palace",
       "slug": "Chelsea-vs-Crystal-Palace",
       "cat": "Football",
@@ -1462,7 +1422,7 @@
       "streams": []
     },
     {
-      "id": 9022,
+      "id": 9028,
       "title": "Chelsea vs Crystal Palace",
       "slug": "Chelsea-vs-Crystal-Palace",
       "cat": "Football",
@@ -1918,6 +1878,46 @@
         "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
         "startTimeIST": "2026-12-24 19:30:00 IST",
         "endTimeIST": "2026-12-25 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 6941,
+      "title": "Dallas Mavericks vs Boston Celtics",
+      "slug": "Dallas-Mavericks-vs-Boston-Celtics",
+      "cat": "Basketball",
+      "status": "ended",
+      "event": {
+        "name": "NBA",
+        "category": "Basketball",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "teamA": "Dallas Mavericks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3411/image",
+        "teamB": "Boston Celtics",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3422/image",
+        "startTimeIST": "2026-12-01 06:30:00 IST",
+        "endTimeIST": "2026-12-01 09:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 6942,
+      "title": "Milwaukee Bucks vs San Antonio Spurs",
+      "slug": "Milwaukee-Bucks-vs-San-Antonio-Spurs",
+      "cat": "Basketball",
+      "status": "ended",
+      "event": {
+        "name": "NBA",
+        "category": "Basketball",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+        "teamA": "Milwaukee Bucks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3410/image",
+        "teamB": "San Antonio Spurs",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
+        "startTimeIST": "2026-12-01 06:30:00 IST",
+        "endTimeIST": "2026-12-01 09:30:00 IST"
       },
       "streams": []
     }
