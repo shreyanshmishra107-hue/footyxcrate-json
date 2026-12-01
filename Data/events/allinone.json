@@ -1,5 +1,5 @@
 {
-  "last_updated": "1/12/2026, 9:36:05 am",
+  "last_updated": "1/12/2026, 9:36:15 am",
   "events": [
     {
       "id": 1236,
@@ -1111,7 +1111,7 @@
       "streams": []
     },
     {
-      "id": 9026,
+      "id": 9029,
       "title": "Inter vs Genoa",
       "slug": "Inter-vs-Genoa",
       "cat": "Football",
@@ -1131,7 +1131,7 @@
       "streams": []
     },
     {
-      "id": 9029,
+      "id": 9032,
       "title": "Inter vs Genoa",
       "slug": "Inter-vs-Genoa",
       "cat": "Football",
@@ -1382,47 +1382,47 @@
       "streams": []
     },
     {
-      "id": 9028,
-      "title": "Chelsea vs Crystal Palace",
-      "slug": "Chelsea-vs-Crystal-Palace",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Premier League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "teamB": "Crystal Palace",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "startTimeIST": "2026-12-03 01:00:00 IST",
-        "endTimeIST": "2026-12-03 03:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 9030,
-      "title": "Chelsea vs Crystal Palace",
-      "slug": "Chelsea-vs-Crystal-Palace",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Premier League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "teamB": "Crystal Palace",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
-        "startTimeIST": "2026-12-03 01:00:00 IST",
-        "endTimeIST": "2026-12-03 03:20:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 9031,
+      "title": "Chelsea vs Crystal Palace",
+      "slug": "Chelsea-vs-Crystal-Palace",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Premier League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "teamB": "Crystal Palace",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "startTimeIST": "2026-12-03 01:00:00 IST",
+        "endTimeIST": "2026-12-03 03:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 9033,
+      "title": "Chelsea vs Crystal Palace",
+      "slug": "Chelsea-vs-Crystal-Palace",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Premier League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+        "teamA": "Chelsea",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
+        "teamB": "Crystal Palace",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/7/image",
+        "startTimeIST": "2026-12-03 01:00:00 IST",
+        "endTimeIST": "2026-12-03 03:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 9034,
       "title": "Chelsea vs Crystal Palace",
       "slug": "Chelsea-vs-Crystal-Palace",
       "cat": "Football",
