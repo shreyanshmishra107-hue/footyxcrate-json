@@ -1,5 +1,5 @@
 {
-  "last_updated": "4/12/2026, 12:34:21 am",
+  "last_updated": "4/12/2026, 12:39:30 am",
   "events": [
     {
       "id": 1884,
@@ -128,6 +128,34 @@
       ]
     },
     {
+      "id": 14343,
+      "title": "EFC 140",
+      "slug": "EFC-140",
+      "cat": "Mixed Martial Arts",
+      "status": "live",
+      "event": {
+        "name": "EFC 140",
+        "category": "Mixed Martial Arts",
+        "type": "",
+        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9oeEzE93HHtSJ9I4Zakx_rwBGb7uekPOUml7sYFtuhA&s=10",
+        "teamA": "EFC",
+        "teamAFlag": "https://i.imgur.com/n4OzU4n.png",
+        "teamB": "EFC",
+        "teamBFlag": "https://i.imgur.com/n4OzU4n.png",
+        "startTimeIST": "2026-12-03 23:00:00 IST",
+        "endTimeIST": ""
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "PlayZ TV",
+          "type": "mpd",
+          "link": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/prmajfawd0/out/v1/d5e14bbd144840bb917f7558d4bc0884/cenc.mpd",
+          "api": "8bbdba18ab0d7703db5f3daf7f63c0d4:126f816b9e3e2784086f5658b2fa2da7"
+        }
+      ]
+    },
+    {
       "id": 14323,
       "title": "CD Atlético Paso vs Sevilla",
       "slug": "CD-Atlético-Paso-vs-Sevilla",
@@ -237,6 +265,55 @@
         "endTimeIST": ""
       },
       "streams": []
+    },
+    {
+      "id": 14344,
+      "title": "UK Championship",
+      "slug": "UK-Championship",
+      "cat": "Snooker",
+      "status": "live",
+      "event": {
+        "name": "UK Championship",
+        "category": "Snooker",
+        "type": "",
+        "logo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamA": "SNOOKER",
+        "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "teamB": "SNOOKER",
+        "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
+        "startTimeIST": "2026-12-04 00:30:00 IST",
+        "endTimeIST": "2026-12-04 04:00:00 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "id": 2,
+          "title": "EUROSPORT EN - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/kbjpsludyv/out/v1/a2cf27ad758a47449c083e3166f1c3a5/cenc.mpd",
+          "api": "9ada9d51e521ee51230960ef875b6f42:a8d895925ccabb044a2c9fa636a764f3"
+        },
+        {
+          "id": 3,
+          "title": "EUROSPORT CZ - AQ",
+          "type": "mpd",
+          "link": "https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd",
+          "api": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "id": 4,
+          "title": "EUROSPORT RU - AQ",
+          "type": "m3u8",
+          "link": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 13662,
