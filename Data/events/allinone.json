@@ -1,5 +1,5 @@
 {
-  "last_updated": "4/12/2026, 3:00:14 pm",
+  "last_updated": "4/12/2026, 3:30:53 pm",
   "events": [
     {
       "id": 1884,
@@ -513,26 +513,6 @@
         "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
         "startTimeIST": "2026-12-24 19:30:00 IST",
         "endTimeIST": "2026-12-25 02:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14377,
-      "title": "New Zealand Breakers vs Melbourne United",
-      "slug": "New-Zealand-Breakers-vs-Melbourne-United",
-      "cat": "Basketball",
-      "status": "ended",
-      "event": {
-        "name": "NBL",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "teamA": "New Zealand Breakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/122090/image",
-        "teamB": "Melbourne United",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3608/image",
-        "startTimeIST": "2026-12-04 12:00:00 IST",
-        "endTimeIST": "2026-12-04 15:00:00 IST"
       },
       "streams": []
     }
