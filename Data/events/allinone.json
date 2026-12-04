@@ -1,5 +1,5 @@
 {
-  "last_updated": "4/12/2026, 12:44:40 am",
+  "last_updated": "4/12/2026, 3:00:14 pm",
   "events": [
     {
       "id": 1884,
@@ -72,86 +72,6 @@
       ]
     },
     {
-      "id": 14346,
-      "title": "Al-Hilal vs Diriyah",
-      "slug": "Al-Hilal-vs-Diriyah",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Saudi Pro League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Hilal",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "teamB": "Diriyah",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/853574/image",
-        "startTimeIST": "2026-12-03 23:00:00 IST",
-        "endTimeIST": "2026-12-04 01:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14347,
-      "title": "CD Atlético Paso vs Sevilla",
-      "slug": "CD-Atlético-Paso-vs-Sevilla",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "CD Atlético Paso",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/327180/image",
-        "teamB": "Sevilla",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2833/image",
-        "startTimeIST": "2026-12-03 23:30:00 IST",
-        "endTimeIST": "2026-12-04 01:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14348,
-      "title": "ISCHGL Trophy",
-      "slug": "ISCHGL-Trophy",
-      "cat": "Tennis",
-      "status": "live",
-      "event": {
-        "name": "ISCHGL Trophy",
-        "category": "Tennis",
-        "type": "",
-        "logo": "https://tennis.silvretta.at/clubs/2688/pages/11d35014882c438164ee5a0d5ec9c53c2a1b0a17.jpg",
-        "teamA": "ISCHGL",
-        "teamAFlag": "https://yt3.googleusercontent.com/L3K9h7RHERpnPxm2DuE6ulnDMsAd3aeS74qwrK-j5O6baCJdYPOVmpgp5gqcn2CNVq_7JhVY49s=s900-c-k-c0x00ffffff-no-rj",
-        "teamB": "ISCHGL",
-        "teamBFlag": "https://yt3.googleusercontent.com/L3K9h7RHERpnPxm2DuE6ulnDMsAd3aeS74qwrK-j5O6baCJdYPOVmpgp5gqcn2CNVq_7JhVY49s=s900-c-k-c0x00ffffff-no-rj",
-        "startTimeIST": "2026-12-03 23:30:00 IST",
-        "endTimeIST": "2026-12-04 02:30:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14349,
-      "title": "Real Ávila CF vs Getafe",
-      "slug": "Real-Ávila-CF-vs-Getafe",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Real Ávila CF",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/77859/image",
-        "teamB": "Getafe",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2859/image",
-        "startTimeIST": "2026-12-03 23:30:00 IST",
-        "endTimeIST": "2026-12-04 01:50:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 1255,
       "title": "GROMDA FIGHT CLUB 26",
       "slug": "GROMDA-FIGHT-CLUB-26",
@@ -172,191 +92,11 @@
       "streams": []
     },
     {
-      "id": 14350,
-      "title": "AFC Ajax vs FC Den Bosch",
-      "slug": "AFC-Ajax-vs-FC-Den-Bosch",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Eurojackpot KNVB Beker",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",
-        "teamA": "AFC Ajax",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2953/image",
-        "teamB": "FC Den Bosch",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2963/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14351,
-      "title": "CD Coria vs Málaga CF",
-      "slug": "CD-Coria-vs-Málaga-CF",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "CD Coria",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/263806/image",
-        "teamB": "Málaga CF",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2830/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14352,
-      "title": "Juventus vs Sassuolo",
-      "slug": "Juventus-vs-Sassuolo",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Coppa Italia",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",
-        "teamA": "Juventus",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2687/image",
-        "teamB": "Sassuolo",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2793/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14353,
-      "title": "Real Jaén vs Valencia",
-      "slug": "Real-Jaén-vs-Valencia",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Real Jaén",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2841/image",
-        "teamB": "Valencia",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2828/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14354,
-      "title": "Real Zaragoza vs Burgos Club de Fútbol",
-      "slug": "Real-Zaragoza-vs-Burgos-Club-de-Fútbol",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "Real Zaragoza",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2815/image",
-        "teamB": "Burgos Club de Fútbol",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2854/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14355,
-      "title": "SD Amorebieta vs Osasuna",
-      "slug": "SD-Amorebieta-vs-Osasuna",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Copa del Rey",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",
-        "teamA": "SD Amorebieta",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/54103/image",
-        "teamB": "Osasuna",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2820/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14356,
-      "title": "Tottenham Hotspur vs Fulham",
-      "slug": "Tottenham-Hotspur-vs-Fulham",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Premier League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Tottenham Hotspur",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/33/image",
-        "teamB": "Fulham",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-        "startTimeIST": "2026-12-04 01:30:00 IST",
-        "endTimeIST": "2026-12-04 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14357,
-      "title": "Los Angeles Rams vs Kansas City Chiefs",
-      "slug": "Los-Angeles-Rams-vs-Kansas-City-Chiefs",
-      "cat": "American football",
-      "status": "upcoming",
-      "event": {
-        "name": "NFL",
-        "category": "American football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Los Angeles Rams",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
-        "teamB": "Kansas City Chiefs",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4422/image",
-        "startTimeIST": "2026-12-04 06:45:00 IST",
-        "endTimeIST": "2026-12-04 10:15:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14358,
-      "title": "New Zealand Breakers vs Melbourne United",
-      "slug": "New-Zealand-Breakers-vs-Melbourne-United",
-      "cat": "Basketball",
-      "status": "upcoming",
-      "event": {
-        "name": "NBL",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "teamA": "New Zealand Breakers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/122090/image",
-        "teamB": "Melbourne United",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3608/image",
-        "startTimeIST": "2026-12-04 12:00:00 IST",
-        "endTimeIST": "2026-12-04 15:00:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14359,
+      "id": 14378,
       "title": "Illawarra Hawks vs Sydney Kings",
       "slug": "Illawarra-Hawks-vs-Sydney-Kings",
       "cat": "Basketball",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "NBL",
         "category": "Basketball",
@@ -597,7 +337,7 @@
       "streams": []
     },
     {
-      "id": 14360,
+      "id": 14379,
       "title": "WWE Monday Night RAW",
       "slug": "WWE-Monday-Night-RAW",
       "cat": "WWE",
@@ -617,7 +357,7 @@
       "streams": []
     },
     {
-      "id": 14361,
+      "id": 14380,
       "title": "NXT",
       "slug": "NXT",
       "cat": "WWE",
@@ -637,7 +377,7 @@
       "streams": []
     },
     {
-      "id": 14362,
+      "id": 14381,
       "title": "AEW Dynamite",
       "slug": "AEW-Dynamite",
       "cat": "WWE",
@@ -737,7 +477,7 @@
       "streams": []
     },
     {
-      "id": 14363,
+      "id": 14382,
       "title": "Rolex SailGP Championship",
       "slug": "Rolex-SailGP-Championship",
       "cat": "Sailing",
@@ -773,6 +513,26 @@
         "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
         "startTimeIST": "2026-12-24 19:30:00 IST",
         "endTimeIST": "2026-12-25 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14377,
+      "title": "New Zealand Breakers vs Melbourne United",
+      "slug": "New-Zealand-Breakers-vs-Melbourne-United",
+      "cat": "Basketball",
+      "status": "ended",
+      "event": {
+        "name": "NBL",
+        "category": "Basketball",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
+        "teamA": "New Zealand Breakers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/122090/image",
+        "teamB": "Melbourne United",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3608/image",
+        "startTimeIST": "2026-12-04 12:00:00 IST",
+        "endTimeIST": "2026-12-04 15:00:00 IST"
       },
       "streams": []
     }
