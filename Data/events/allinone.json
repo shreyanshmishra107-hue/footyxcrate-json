@@ -1,5 +1,5 @@
 {
-  "last_updated": "5/12/2026, 12:02:38 am",
+  "last_updated": "5/12/2026, 12:07:30 am",
   "events": [
     {
       "id": 1884,
@@ -70,26 +70,6 @@
           "api": ""
         }
       ]
-    },
-    {
-      "id": 14436,
-      "title": "EFC 140",
-      "slug": "EFC-140",
-      "cat": "Mixed Martial Arts",
-      "status": "live",
-      "event": {
-        "name": "EFC 140",
-        "category": "Mixed Martial Arts",
-        "type": "",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9oeEzE93HHtSJ9I4Zakx_rwBGb7uekPOUml7sYFtuhA&s=10",
-        "teamA": "EFC",
-        "teamAFlag": "https://i.imgur.com/n4OzU4n.png",
-        "teamB": "EFC",
-        "teamBFlag": "https://i.imgur.com/n4OzU4n.png",
-        "startTimeIST": "2026-12-03 23:00:00 IST",
-        "endTimeIST": ""
-      },
-      "streams": []
     },
     {
       "id": 1255,
