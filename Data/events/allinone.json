@@ -1,5 +1,5 @@
 {
-  "last_updated": "4/12/2026, 3:30:53 pm",
+  "last_updated": "4/12/2026, 11:52:25 pm",
   "events": [
     {
       "id": 1884,
@@ -92,31 +92,11 @@
       "streams": []
     },
     {
-      "id": 14378,
-      "title": "Illawarra Hawks vs Sydney Kings",
-      "slug": "Illawarra-Hawks-vs-Sydney-Kings",
-      "cat": "Basketball",
-      "status": "live",
-      "event": {
-        "name": "NBL",
-        "category": "Basketball",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",
-        "teamA": "Illawarra Hawks",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3613/image",
-        "teamB": "Sydney Kings",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3614/image",
-        "startTimeIST": "2026-12-04 14:00:00 IST",
-        "endTimeIST": "2026-12-04 17:00:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 6805,
       "title": "South Africa vs Bangladesh",
       "slug": "South-Africa-vs-Bangladesh",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "One Day International",
         "category": "Cricket",
@@ -217,31 +197,11 @@
       ]
     },
     {
-      "id": 5534,
-      "title": "ONE FRIDAY FIGHTS 179",
-      "slug": "Petkhaokradong-Lukjaomaesaithong-vs-Vadzim-Shapiatsiuk",
-      "cat": "Mixed Martial Arts",
-      "status": "upcoming",
-      "event": {
-        "name": "ONE FRIDAY FIGHTS 179",
-        "category": "Mixed Martial Arts",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",
-        "teamA": "ONE",
-        "teamAFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "teamB": "ONE",
-        "teamBFlag": "https://upload.wikimedia.org/wikipedia/en/b/b0/ONE_Championship_company_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-        "startTimeIST": "2026-12-04 19:00:00 IST",
-        "endTimeIST": "2026-12-04 22:30:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 1256,
       "title": "McKenna vs Aleksejevs",
       "slug": "McKenna-vs-Aleksejevs",
       "cat": "Boxing",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Zuffa Boxing 14",
         "category": "Boxing",
@@ -337,7 +297,7 @@
       "streams": []
     },
     {
-      "id": 14379,
+      "id": 14431,
       "title": "WWE Monday Night RAW",
       "slug": "WWE-Monday-Night-RAW",
       "cat": "WWE",
@@ -357,7 +317,7 @@
       "streams": []
     },
     {
-      "id": 14380,
+      "id": 14432,
       "title": "NXT",
       "slug": "NXT",
       "cat": "WWE",
@@ -377,7 +337,7 @@
       "streams": []
     },
     {
-      "id": 14381,
+      "id": 14433,
       "title": "AEW Dynamite",
       "slug": "AEW-Dynamite",
       "cat": "WWE",
@@ -477,7 +437,7 @@
       "streams": []
     },
     {
-      "id": 14382,
+      "id": 14434,
       "title": "Rolex SailGP Championship",
       "slug": "Rolex-SailGP-Championship",
       "cat": "Sailing",
