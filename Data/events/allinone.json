@@ -1,5 +1,5 @@
 {
-  "last_updated": "5/12/2026, 12:07:30 am",
+  "last_updated": "5/12/2026, 6:31:23 am",
   "events": [
     {
       "id": 1884,
@@ -197,31 +197,11 @@
       ]
     },
     {
-      "id": 1256,
-      "title": "McKenna vs Aleksejevs",
-      "slug": "McKenna-vs-Aleksejevs",
-      "cat": "Boxing",
-      "status": "live",
-      "event": {
-        "name": "Zuffa Boxing 14",
-        "category": "Boxing",
-        "type": "",
-        "logo": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "teamA": "McKenna",
-        "teamAFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "teamB": "Aleksejevs",
-        "teamBFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
-        "startTimeIST": "2026-12-04 22:30:00 IST",
-        "endTimeIST": "2026-12-05 06:30:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 4003,
       "title": "BKFC FIGHT NIGHT",
       "slug": "BKFC-FIGHT-NIGHT",
       "cat": "Mixed Martial Arts",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "BKFC FIGHT NIGHT",
         "category": "Mixed Martial Arts",
@@ -241,7 +221,7 @@
       "title": "Friday Night SmackDown",
       "slug": "Friday-Night-SmackDown",
       "cat": "WWE",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Friday Night SmackDown",
         "category": "WWE",
@@ -297,7 +277,7 @@
       "streams": []
     },
     {
-      "id": 14437,
+      "id": 14486,
       "title": "WWE Monday Night RAW",
       "slug": "WWE-Monday-Night-RAW",
       "cat": "WWE",
@@ -317,7 +297,7 @@
       "streams": []
     },
     {
-      "id": 14438,
+      "id": 14487,
       "title": "NXT",
       "slug": "NXT",
       "cat": "WWE",
@@ -337,7 +317,7 @@
       "streams": []
     },
     {
-      "id": 14439,
+      "id": 14488,
       "title": "AEW Dynamite",
       "slug": "AEW-Dynamite",
       "cat": "WWE",
@@ -437,7 +417,7 @@
       "streams": []
     },
     {
-      "id": 14440,
+      "id": 14489,
       "title": "Rolex SailGP Championship",
       "slug": "Rolex-SailGP-Championship",
       "cat": "Sailing",
@@ -473,6 +453,26 @@
         "teamBFlag": "https://thumbs.fite.tv/api_11/icons/1122_publisher_240x240.png",
         "startTimeIST": "2026-12-24 19:30:00 IST",
         "endTimeIST": "2026-12-25 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 1256,
+      "title": "McKenna vs Aleksejevs",
+      "slug": "McKenna-vs-Aleksejevs",
+      "cat": "Boxing",
+      "status": "ended",
+      "event": {
+        "name": "Zuffa Boxing 14",
+        "category": "Boxing",
+        "type": "",
+        "logo": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
+        "teamA": "McKenna",
+        "teamAFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
+        "teamB": "Aleksejevs",
+        "teamBFlag": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",
+        "startTimeIST": "2026-12-04 22:30:00 IST",
+        "endTimeIST": "2026-12-05 06:30:00 IST"
       },
       "streams": []
     }
