@@ -1,62 +1,6 @@
 {
-  "last_updated": "6/12/2026, 9:48:01 pm",
+  "last_updated": "6/12/2026, 10:20:23 pm",
   "events": [
-    {
-      "id": 14573,
-      "title": "FC Schalke 04 vs Borussia Dortmund",
-      "slug": "FC-Schalke-04-vs-Borussia-Dortmund",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Bundesliga",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-        "teamA": "FC Schalke 04",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
-        "teamB": "Borussia Dortmund",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
-        "startTimeIST": "2026-12-06 20:00:00 IST",
-        "endTimeIST": "2026-12-06 22:20:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "DAZN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3qgyrklhkx/out/v1/2af72fcfea8e4384b085af0d49f3c2d8/cenc.mpd",
-          "api": "3cd38ab48870d9a243482ae50bad7fcf:5274ba874fad590ab8785f5da2110bc4"
-        },
-        {
-          "id": 2,
-          "title": "beIN ENGLISH - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
-        },
-        {
-          "id": 3,
-          "title": "PEACOCK - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ljpjxtw0q/out/v1/50e2abae5a8c4d4f9a6e7fddb9b8b8c3/cenc.mpd",
-          "api": "a830af3612c4d1b8b23efeac0ac586e2:8633138fec6e900b82a504803bdf6bc4"
-        },
-        {
-          "id": 4,
-          "title": "DAZN DE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ary4z7iwqw/out/v1/6bab0c8538214aef91186ad6fee447b2/cenc.mpd",
-          "api": "3d804916f908680548154fc8c9a251ee:0877c5c64bec6414555130c1b4845415"
-        },
-        {
-          "id": 5,
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "link": "https://live01-cn-ali.kdptepw.cn/live/15604170_tsc.m3u8",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 14511,
       "title": "International League T20",
@@ -341,7 +285,7 @@
       "title": "SV 07 Elversberg vs VfB Stuttgart",
       "slug": "SV-07-Elversberg-vs-VfB-Stuttgart",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -369,7 +313,7 @@
       "title": "Tottenham Hotspur vs Arsenal",
       "slug": "Tottenham-Hotspur-vs-Arsenal",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -1083,6 +1027,62 @@
         "endTimeIST": "2026-12-12 18:40:00 IST"
       },
       "streams": []
+    },
+    {
+      "id": 14573,
+      "title": "FC Schalke 04 vs Borussia Dortmund",
+      "slug": "FC-Schalke-04-vs-Borussia-Dortmund",
+      "cat": "Football",
+      "status": "ended",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Bundesliga",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
+        "teamA": "FC Schalke 04",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2530/image",
+        "teamB": "Borussia Dortmund",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2673/image",
+        "startTimeIST": "2026-12-06 20:00:00 IST",
+        "endTimeIST": "2026-12-06 22:20:00 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3qgyrklhkx/out/v1/2af72fcfea8e4384b085af0d49f3c2d8/cenc.mpd",
+          "api": "3cd38ab48870d9a243482ae50bad7fcf:5274ba874fad590ab8785f5da2110bc4"
+        },
+        {
+          "id": 2,
+          "title": "beIN ENGLISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "id": 3,
+          "title": "PEACOCK - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1ljpjxtw0q/out/v1/50e2abae5a8c4d4f9a6e7fddb9b8b8c3/cenc.mpd",
+          "api": "a830af3612c4d1b8b23efeac0ac586e2:8633138fec6e900b82a504803bdf6bc4"
+        },
+        {
+          "id": 4,
+          "title": "DAZN DE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ary4z7iwqw/out/v1/6bab0c8538214aef91186ad6fee447b2/cenc.mpd",
+          "api": "3d804916f908680548154fc8c9a251ee:0877c5c64bec6414555130c1b4845415"
+        },
+        {
+          "id": 5,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://live01-cn-ali.kdptepw.cn/live/15604170_tsc.m3u8",
+          "api": ""
+        }
+      ]
     }
   ]
 }
