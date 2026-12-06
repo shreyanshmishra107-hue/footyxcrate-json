@@ -1,62 +1,6 @@
 {
-  "last_updated": "6/12/2026, 4:50:44 am",
+  "last_updated": "6/12/2026, 12:25:14 pm",
   "events": [
-    {
-      "id": 14528,
-      "title": "I. Adesanya vs S. Magomedov",
-      "slug": "I.-Adesanya-vs-S.-Magomedov",
-      "cat": "Boxing",
-      "status": "live",
-      "event": {
-        "name": "Boxing",
-        "category": "Boxing",
-        "type": "UFC",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/19906/image",
-        "teamA": "I. Adesanya",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/470041/image",
-        "teamB": "S. Magomedov",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/494444/image",
-        "startTimeIST": "2026-12-05 21:30:44 IST",
-        "endTimeIST": "2026-12-06 10:30:54 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "PARAMOUNT+ - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kakccnursa/out/v1/fd145d5e3bd2484498077b0306467ada/cenc.mpd",
-          "api": "42d037632738d5ab9ceab3c7bf34bb3d:92f0994a5d3c1f4b71df4160fdc687b4"
-        },
-        {
-          "id": 2,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "id": 3,
-          "title": "UFC LIVE - AQ",
-          "type": "m3u8",
-          "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
-          "api": ""
-        },
-        {
-          "id": 4,
-          "title": "SportsNet - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ccupb3gevq/out/v1/d9d54c61efab463981d1a7d04ceeb44c/cenc.mpd",
-          "api": "60de674d9db66df9ba090e06871d3554:18071eac168232fc3d45549049c1de6b"
-        },
-        {
-          "id": 5,
-          "title": "UFC TV - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd",
-          "api": "a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47"
-        }
-      ]
-    },
     {
       "id": 14511,
       "title": "International League T20",
@@ -804,6 +748,66 @@
       "streams": []
     },
     {
+      "id": 14593,
+      "title": "Atlanta Falcons vs Detroit Lions",
+      "slug": "Atlanta-Falcons-vs-Detroit-Lions",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Atlanta Falcons",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+        "teamB": "Detroit Lions",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14594,
+      "title": "Chicago Bears vs Jacksonville Jaguars",
+      "slug": "Chicago-Bears-vs-Jacksonville-Jaguars",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Chicago Bears",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
+        "teamB": "Jacksonville Jaguars",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14595,
+      "title": "Cleveland Browns vs Cincinnati Bengals",
+      "slug": "Cleveland-Browns-vs-Cincinnati-Bengals",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Cleveland Browns",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+        "teamB": "Cincinnati Bengals",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 14587,
       "title": "Estoril Praia vs Vitória SC",
       "slug": "Estoril-Praia-vs-Vitória-SC",
@@ -820,6 +824,86 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3009/image",
         "startTimeIST": "2026-12-06 23:30:00 IST",
         "endTimeIST": "2026-12-07 01:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14596,
+      "title": "New Orleans Saints vs Green Bay Packers",
+      "slug": "New-Orleans-Saints-vs-Green-Bay-Packers",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "New Orleans Saints",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+        "teamB": "Green Bay Packers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14597,
+      "title": "New York Giants vs San Francisco 49ers",
+      "slug": "New-York-Giants-vs-San-Francisco-49ers",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "New York Giants",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+        "teamB": "San Francisco 49ers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4389/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14598,
+      "title": "Tampa Bay Buccaneers vs Los Angeles Chargers",
+      "slug": "Tampa-Bay-Buccaneers-vs-Los-Angeles-Chargers",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Tampa Bay Buccaneers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamB": "Los Angeles Chargers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4429/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14599,
+      "title": "Tennessee Titans vs Washington Commanders",
+      "slug": "Tennessee-Titans-vs-Washington-Commanders",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Tennessee Titans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+        "teamB": "Washington Commanders",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "startTimeIST": "2026-12-06 23:30:00 IST",
+        "endTimeIST": "2026-12-07 02:30:00 IST"
       },
       "streams": []
     },
@@ -920,6 +1004,106 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
         "startTimeIST": "2026-12-07 02:00:00 IST",
         "endTimeIST": "2026-12-07 04:20:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14600,
+      "title": "Arizona Cardinals vs Philadelphia Eagles",
+      "slug": "Arizona-Cardinals-vs-Philadelphia-Eagles",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Arizona Cardinals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamB": "Philadelphia Eagles",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4428/image",
+        "startTimeIST": "2026-12-07 02:35:00 IST",
+        "endTimeIST": "2026-12-07 05:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14601,
+      "title": "Denver Broncos vs Miami Dolphins",
+      "slug": "Denver-Broncos-vs-Miami-Dolphins",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Denver Broncos",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+        "teamB": "Miami Dolphins",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+        "startTimeIST": "2026-12-07 02:35:00 IST",
+        "endTimeIST": "2026-12-07 05:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14602,
+      "title": "Minnesota Vikings vs Carolina Panthers",
+      "slug": "Minnesota-Vikings-vs-Carolina-Panthers",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Minnesota Vikings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamB": "Carolina Panthers",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "startTimeIST": "2026-12-07 02:55:00 IST",
+        "endTimeIST": "2026-12-07 05:55:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14603,
+      "title": "New England Patriots vs Buffalo Bills",
+      "slug": "New-England-Patriots-vs-Buffalo-Bills",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "New England Patriots",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "teamB": "Buffalo Bills",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
+        "startTimeIST": "2026-12-07 02:55:00 IST",
+        "endTimeIST": "2026-12-07 05:55:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14604,
+      "title": "Pittsburgh Steelers vs Houston Texans",
+      "slug": "Pittsburgh-Steelers-vs-Houston-Texans",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Pittsburgh Steelers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "teamB": "Houston Texans",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "startTimeIST": "2026-12-07 06:50:00 IST",
+        "endTimeIST": "2026-12-07 09:50:00 IST"
       },
       "streams": []
     },
