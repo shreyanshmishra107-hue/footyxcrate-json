@@ -1,75 +1,12 @@
 {
-  "last_updated": "7/12/2026, 9:12:12 am",
+  "last_updated": "7/12/2026, 7:41:36 pm",
   "events": [
-    {
-      "id": 14604,
-      "title": "Pittsburgh Steelers vs Houston Texans",
-      "slug": "Pittsburgh-Steelers-vs-Houston-Texans",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Pittsburgh Steelers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
-        "teamB": "Houston Texans",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4324/image",
-        "startTimeIST": "2026-12-07 06:50:00 IST",
-        "endTimeIST": "2026-12-07 09:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "DAZN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnfffyp9ea/out/v1/b041c08d90044cf0bab3765939d1c40a/cenc.mpd",
-          "api": "92c8ad9fed949351d7a7514103b7ab8d:920bddaeafe2ab4ef12da8057659e6fa"
-        },
-        {
-          "id": 2,
-          "title": "TSN SPORTS 1 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "id": 3,
-          "title": "SKY TOP EVENT - AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        },
-        {
-          "id": 4,
-          "title": "TSN SPORTS 4 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "id": 5,
-          "title": "ESPN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd",
-          "api": "731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56"
-        },
-        {
-          "id": 6,
-          "title": "TSN SPORTS 5 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        }
-      ]
-    },
     {
       "id": 6805,
       "title": "South Africa vs Bangladesh",
       "slug": "South-Africa-vs-Bangladesh",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -87,84 +24,42 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
-          "api": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h7fw7f6yb8/out/v1/3bb9888487d041f299f2fe165a35f04e/cenc.mpd",
+          "api": "cd9b62b9be4a7bd7169539a5c93072f0:00eb90c021a3fb9a2ca01c7ba72708e3"
         },
         {
           "id": 2,
-          "title": "FANCODE - AQ",
+          "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "api": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/h7fw7f6yb8/out/v1/3bb9888487d041f299f2fe165a35f04e/cenc.mpd",
+          "api": "cd9b62b9be4a7bd7169539a5c93072f0:00eb90c021a3fb9a2ca01c7ba72708e3"
         },
         {
           "id": 3,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-          "api": ""
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "id": 4,
-          "title": "TAMASHA PRO AQ",
-          "type": "m3u8",
-          "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "EURO SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-          "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
-        },
-        {
-          "id": 6,
           "title": "SKY CRICKET - AQ",
           "type": "m3u8",
           "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
           "api": ""
         },
         {
-          "id": 7,
-          "title": "WILLOW S2 - AQ",
+          "id": 5,
+          "title": "EUROSPORT - AQ",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
-          "api": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df"
+          "link": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "api": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814"
         },
         {
-          "id": 8,
-          "title": "FANCODE - SD",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd?",
-          "api": "5318e462b9e0677487cb87837f0bbdb1:4fa0fb973b95738306005f2e8591bf8e"
-        },
-        {
-          "id": 9,
-          "title": "A SPORTS - AQ",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 10,
+          "id": 6,
           "title": "A SPORTS HD",
           "type": "m3u8",
-          "link": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8",
-          "api": ""
-        },
-        {
-          "id": 11,
-          "title": "T SPORTS HD",
-          "type": "m3u8",
-          "link": "https://playztv-apps.pages.dev/ptv-sports/index.m3u8",
-          "api": ""
-        },
-        {
-          "id": 12,
-          "title": "FANCODE [IND]",
-          "type": "m3u8",
-          "link": "https://in-mc-vod.fancode.com/mumbai/4250651_english_hls_d4285d152438599_1ta-di_h264/index.m3u8",
+          "link": "https://live.msnetworks.net/a-sports/master.m3u8",
           "api": ""
         }
       ]
@@ -174,7 +69,7 @@
       "title": "Japan U17 vs France U17",
       "slug": "Japan-U17-vs-France-U17",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -187,14 +82,43 @@
         "startTimeIST": "2026-12-07 18:30:00 IST",
         "endTimeIST": "2026-12-07 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "TSN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+          "api": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0"
+        },
+        {
+          "id": 2,
+          "title": "D SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "api": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+        },
+        {
+          "id": 3,
+          "title": "FOX SOCCER+ HD",
+          "type": "mpd",
+          "link": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
+          "api": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f"
+        },
+        {
+          "id": 4,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 14606,
       "title": "Abha vs Al-Kholood",
       "slug": "Abha-vs-Al-Kholood",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -207,14 +131,22 @@
         "startTimeIST": "2026-12-07 19:10:00 IST",
         "endTimeIST": "2026-12-07 21:30:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 14607,
       "title": "Pakhtakor Tashkent vs Tractor FC",
       "slug": "Pakhtakor-Tashkent-vs-Tractor-FC",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -227,14 +159,22 @@
         "startTimeIST": "2026-12-07 19:15:00 IST",
         "endTimeIST": "2026-12-07 21:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel4.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 14608,
       "title": "Italy U17 vs Brazil U17",
       "slug": "Italy-U17-vs-Brazil-U17",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -247,7 +187,36 @@
         "startTimeIST": "2026-12-07 19:30:00 IST",
         "endTimeIST": "2026-12-07 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "TSN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "id": 2,
+          "title": "FOX SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+          "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
+        },
+        {
+          "id": 3,
+          "title": "SporTV BR - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+          "api": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
+        },
+        {
+          "id": 4,
+          "title": "D SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "api": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+        }
+      ]
     },
     {
       "id": 14511,
@@ -609,6 +578,26 @@
         "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
         "startTimeIST": "2026-12-08 05:30:21 IST",
         "endTimeIST": "2026-12-08 08:30:24 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 14623,
+      "title": "Seattle Seahawks vs Dallas Cowboys",
+      "slug": "Seattle-Seahawks-vs-Dallas-Cowboys",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Seattle Seahawks",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4430/image",
+        "teamB": "Dallas Cowboys",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+        "startTimeIST": "2026-12-08 06:45:00 IST",
+        "endTimeIST": "2026-12-08 09:45:00 IST"
       },
       "streams": []
     },
