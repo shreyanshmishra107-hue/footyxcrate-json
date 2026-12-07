@@ -1,124 +1,12 @@
 {
-  "last_updated": "7/12/2026, 4:24:44 am",
+  "last_updated": "7/12/2026, 9:12:12 am",
   "events": [
-    {
-      "id": 14600,
-      "title": "Arizona Cardinals vs Philadelphia Eagles",
-      "slug": "Arizona-Cardinals-vs-Philadelphia-Eagles",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Arizona Cardinals",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-        "teamB": "Philadelphia Eagles",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "startTimeIST": "2026-12-07 02:35:00 IST",
-        "endTimeIST": "2026-12-07 05:35:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "SKY SPORTS - AQ",
-          "type": "m3u8",
-          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 14601,
-      "title": "Denver Broncos vs Miami Dolphins",
-      "slug": "Denver-Broncos-vs-Miami-Dolphins",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Denver Broncos",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "teamB": "Miami Dolphins",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
-        "startTimeIST": "2026-12-07 02:35:00 IST",
-        "endTimeIST": "2026-12-07 05:35:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 14602,
-      "title": "Minnesota Vikings vs Carolina Panthers",
-      "slug": "Minnesota-Vikings-vs-Carolina-Panthers",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Minnesota Vikings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamB": "Carolina Panthers",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4415/image",
-        "startTimeIST": "2026-12-07 02:55:00 IST",
-        "endTimeIST": "2026-12-07 05:55:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ]
-    },
-    {
-      "id": 14603,
-      "title": "New England Patriots vs Buffalo Bills",
-      "slug": "New-England-Patriots-vs-Buffalo-Bills",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "New England Patriots",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4424/image",
-        "teamB": "Buffalo Bills",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "startTimeIST": "2026-12-07 02:55:00 IST",
-        "endTimeIST": "2026-12-07 05:55:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 14604,
       "title": "Pittsburgh Steelers vs Houston Texans",
       "slug": "Pittsburgh-Steelers-vs-Houston-Texans",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -131,7 +19,50 @@
         "startTimeIST": "2026-12-07 06:50:00 IST",
         "endTimeIST": "2026-12-07 09:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnfffyp9ea/out/v1/b041c08d90044cf0bab3765939d1c40a/cenc.mpd",
+          "api": "92c8ad9fed949351d7a7514103b7ab8d:920bddaeafe2ab4ef12da8057659e6fa"
+        },
+        {
+          "id": 2,
+          "title": "TSN SPORTS 1 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "id": 3,
+          "title": "SKY TOP EVENT - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "id": 4,
+          "title": "TSN SPORTS 4 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "id": 5,
+          "title": "ESPN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd",
+          "api": "731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56"
+        },
+        {
+          "id": 6,
+          "title": "TSN SPORTS 5 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ]
     },
     {
       "id": 6805,
@@ -798,26 +729,6 @@
         "teamBFlag": "https://img.sofascore.com/api/v1/team/187735/image",
         "startTimeIST": "2026-12-12 14:40:00 IST",
         "endTimeIST": "2026-12-12 18:40:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 14592,
-      "title": "Famalicão vs Académico Viseu FC",
-      "slug": "Famalicão-vs-Académico-Viseu-FC",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Liga Portugal Betclic",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "teamA": "Famalicão",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "teamB": "Académico Viseu FC",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
-        "startTimeIST": "2026-12-07 02:00:00 IST",
-        "endTimeIST": "2026-12-07 04:20:00 IST"
       },
       "streams": []
     }
