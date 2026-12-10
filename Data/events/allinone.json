@@ -1,5 +1,5 @@
 {
-  "last_updated": "11/12/2026, 12:03:50 am",
+  "last_updated": "11/12/2026, 12:34:35 am",
   "events": [
     {
       "id": 15198,
@@ -812,6 +812,96 @@
           "api": "095f0ce80820dff7cc40475d9d13e38a:f7122ac990f124bc087e2e27a70723e8"
         }
       ]
+    },
+    {
+      "id": 15551,
+      "title": "Next Gen ATP Finals",
+      "slug": "Elias-Ymer-vs-Federico-Cinà",
+      "cat": "Tennis",
+      "status": "live",
+      "event": {
+        "name": "Next Gen ATP Finals",
+        "category": "Tennis",
+        "type": "",
+        "logo": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
+        "teamA": "ATP",
+        "teamAFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
+        "teamB": "ATP",
+        "teamBFlag": "https://crystalpng.com/wp-content/uploads/2025/11/new-atp-tour-logo.png",
+        "startTimeIST": "2026-12-11 00:30:00 IST",
+        "endTimeIST": "2026-12-11 04:00:00 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "BEIN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "api": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281"
+        },
+        {
+          "id": 2,
+          "title": "TSN SPORTS AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "api": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62"
+        },
+        {
+          "id": 3,
+          "title": "SKY TOP EVENT AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
+        },
+        {
+          "id": 4,
+          "title": "SKY TENNIS AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
+          "api": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f"
+        },
+        {
+          "id": 5,
+          "title": "TENNIS 2 - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bfigtl960n/out/v1/5ba5484550e84681bff2e8ca994266c1/cenc.mpd",
+          "api": "59f50679c9e60963bd0cb6640992aaaa:8685817c4d31f322e08940feeae2855a"
+        },
+        {
+          "id": 6,
+          "title": "SETANTA SPORTS AQ",
+          "type": "m3u8",
+          "link": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 7,
+          "title": "FANCODE [IND]",
+          "type": "m3u8",
+          "link": "https://in-mc-vod.fancode.com/mumbai/4251156_english_hls_691d0d362670550_1ta-di_h264/index.m3u8",
+          "api": ""
+        }
+      ]
+    },
+    {
+      "id": 15552,
+      "title": "Darts Live - WM",
+      "slug": "Darts-Live-WM",
+      "cat": "Darts",
+      "status": "upcoming",
+      "event": {
+        "name": "Darts Live - WM",
+        "category": "Darts",
+        "type": "",
+        "logo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamA": "Darts",
+        "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "teamB": "Darts",
+        "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+        "startTimeIST": "2026-12-11 00:45:00 IST",
+        "endTimeIST": "2026-12-11 03:45:00 IST"
+      },
+      "streams": []
     },
     {
       "id": 15508,
