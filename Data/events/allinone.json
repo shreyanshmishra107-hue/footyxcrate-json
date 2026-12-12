@@ -1,5 +1,5 @@
 {
-  "last_updated": "12/12/2026, 10:50:59 pm",
+  "last_updated": "12/12/2026, 10:53:13 pm",
   "events": [
     {
       "id": 15195,
@@ -1691,26 +1691,6 @@
       "streams": []
     },
     {
-      "id": 18511,
-      "title": "Crystal Palace vs Manchester City",
-      "slug": "Crystal-Palace-vs-Manchester-City",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Women's Super League",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "teamA": "Crystal Palace",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/234204/image",
-        "teamB": "Manchester City",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/142658/image",
-        "startTimeIST": "2026-12-13 17:30:00 IST",
-        "endTimeIST": "2026-12-13 19:50:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 18518,
       "title": "Crystal Palace vs Manchester City",
       "slug": "Crystal-Palace-vs-Manchester-City",
@@ -1731,9 +1711,9 @@
       "streams": []
     },
     {
-      "id": 18512,
-      "title": "Manchester United vs Brighton",
-      "slug": "Manchester-United-vs-Brighton",
+      "id": 18525,
+      "title": "Crystal Palace vs Manchester City",
+      "slug": "Crystal-Palace-vs-Manchester-City",
       "cat": "Football",
       "status": "upcoming",
       "event": {
@@ -1741,10 +1721,10 @@
         "category": "Football",
         "type": "",
         "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-        "teamA": "Manchester United",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/301455/image",
-        "teamB": "Brighton",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/266376/image",
+        "teamA": "Crystal Palace",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/234204/image",
+        "teamB": "Manchester City",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/142658/image",
         "startTimeIST": "2026-12-13 17:30:00 IST",
         "endTimeIST": "2026-12-13 19:50:00 IST"
       },
@@ -1771,7 +1751,27 @@
       "streams": []
     },
     {
-      "id": 18513,
+      "id": 18526,
+      "title": "Manchester United vs Brighton",
+      "slug": "Manchester-United-vs-Brighton",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Women's Super League",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
+        "teamA": "Manchester United",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/301455/image",
+        "teamB": "Brighton",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/266376/image",
+        "startTimeIST": "2026-12-13 17:30:00 IST",
+        "endTimeIST": "2026-12-13 19:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 18520,
       "title": "St. Johnstone vs Rangers",
       "slug": "St.-Johnstone-vs-Rangers",
       "cat": "Football",
@@ -1791,7 +1791,7 @@
       "streams": []
     },
     {
-      "id": 18520,
+      "id": 18527,
       "title": "St. Johnstone vs Rangers",
       "slug": "St.-Johnstone-vs-Rangers",
       "cat": "Football",
@@ -1931,26 +1931,6 @@
       "streams": []
     },
     {
-      "id": 18514,
-      "title": "Çaykur Rizespor vs Başakşehir FK",
-      "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Trendyol Süper Lig",
-        "category": "Football",
-        "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "teamA": "Çaykur Rizespor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3064/image",
-        "teamB": "Başakşehir FK",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3086/image",
-        "startTimeIST": "2026-12-13 18:30:00 IST",
-        "endTimeIST": "2026-12-13 20:50:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 18521,
       "title": "Çaykur Rizespor vs Başakşehir FK",
       "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
@@ -1971,20 +1951,20 @@
       "streams": []
     },
     {
-      "id": 18515,
-      "title": "Eibar vs Sporting Gijón",
-      "slug": "Eibar-vs-Sporting-Gijón",
+      "id": 18528,
+      "title": "Çaykur Rizespor vs Başakşehir FK",
+      "slug": "Çaykur-Rizespor-vs-Başakşehir-FK",
       "cat": "Football",
       "status": "upcoming",
       "event": {
-        "name": "LaLiga 2",
+        "name": "Trendyol Süper Lig",
         "category": "Football",
         "type": "",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "teamA": "Eibar",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
-        "teamB": "Sporting Gijón",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
+        "teamA": "Çaykur Rizespor",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3064/image",
+        "teamB": "Başakşehir FK",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3086/image",
         "startTimeIST": "2026-12-13 18:30:00 IST",
         "endTimeIST": "2026-12-13 20:50:00 IST"
       },
@@ -2011,7 +1991,27 @@
       "streams": []
     },
     {
-      "id": 18516,
+      "id": 18529,
+      "title": "Eibar vs Sporting Gijón",
+      "slug": "Eibar-vs-Sporting-Gijón",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "LaLiga 2",
+        "category": "Football",
+        "type": "",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+        "teamA": "Eibar",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2839/image",
+        "teamB": "Sporting Gijón",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/2852/image",
+        "startTimeIST": "2026-12-13 18:30:00 IST",
+        "endTimeIST": "2026-12-13 20:50:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 18523,
       "title": "Göztepe vs Konyaspor",
       "slug": "Göztepe-vs-Konyaspor",
       "cat": "Football",
@@ -2031,7 +2031,7 @@
       "streams": []
     },
     {
-      "id": 18523,
+      "id": 18530,
       "title": "Göztepe vs Konyaspor",
       "slug": "Göztepe-vs-Konyaspor",
       "cat": "Football",
@@ -2071,7 +2071,7 @@
       "streams": []
     },
     {
-      "id": 18517,
+      "id": 18524,
       "title": "FC Groningen vs Feyenoord",
       "slug": "FC-Groningen-vs-Feyenoord",
       "cat": "Football",
@@ -2091,7 +2091,7 @@
       "streams": []
     },
     {
-      "id": 18524,
+      "id": 18531,
       "title": "FC Groningen vs Feyenoord",
       "slug": "FC-Groningen-vs-Feyenoord",
       "cat": "Football",
