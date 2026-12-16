@@ -1,5 +1,5 @@
 {
-  "last_updated": "16/12/2026, 7:47:17 pm",
+  "last_updated": "16/12/2026, 7:52:25 pm",
   "events": [
     {
       "id": 19841,
@@ -1011,55 +1011,6 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
-    },
-    {
-      "id": 19921,
-      "title": "IPL Auction 2027",
-      "slug": "ipl-auction-2027",
-      "cat": "Cricket",
-      "status": "ended",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "IPL Auction 2027",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "teamA": "IPL Auction",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "teamB": "IPL Auction",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQanNOkyYzS2NQvcxQnlnxvEAs-Go-XlpZUuTN6reN2rm59Qzoj8d_CRfFK&s=10",
-        "startTimeIST": "2026-12-16 10:30:12 IST",
-        "endTimeIST": "2026-12-16 19:20:36 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
-          "api": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd",
-          "api": "8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c"
-        },
-        {
-          "id": 3,
-          "title": "HOTSTAR HIN - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd",
-          "api": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774"
-        },
-        {
-          "id": 4,
-          "title": "HOTSTAR ENG - IN",
-          "type": "mpd",
-          "link": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd",
-          "api": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a"
-        }
-      ]
     }
   ]
 }
