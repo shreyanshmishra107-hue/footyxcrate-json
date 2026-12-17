@@ -1,5 +1,5 @@
 {
-  "last_updated": "17/12/2026, 2:08:34 pm",
+  "last_updated": "17/12/2026, 8:17:25 pm",
   "events": [
     {
       "id": 3117,
@@ -58,67 +58,11 @@
       ]
     },
     {
-      "id": 3154,
-      "title": "Hobart Hurricanes vs Brisbane Heat",
-      "slug": "Hobart-Hurricanes-vs-Brisbane-Heat",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Hobart Hurricanes",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "teamB": "Brisbane Heat",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
-        "startTimeIST": "2026-12-17 13:45:00 IST",
-        "endTimeIST": "2026-12-17 17:45:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "api": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wqip4rym4v/out/v1/88334fa7bae842069e79ee60572e3fde/cenc.mpd",
-          "api": "1557ef3b63bb4421711ece0549bc8d3d:c5a1780df7b3d726a7eb8f73cf8661d2"
-        },
-        {
-          "id": 3,
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 4,
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
       "id": 3118,
       "title": "International League T20",
       "slug": "ilt-international-league-t20",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -136,29 +80,29 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
-          "api": "24b8bcb5d7e3e611bf37b2456a84aa62:c3d719d8ba91f446b9adcb172ec71dc3"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "api": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
         },
         {
           "id": 2,
           "title": "TNT SPORTS - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
         },
         {
           "id": 3,
           "title": "FANCODE - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
         },
         {
           "id": 4,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd",
-          "api": "24b8bcb5d7e3e611bf37b2456a84aa62:c3d719d8ba91f446b9adcb172ec71dc3"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd",
+          "api": "8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044"
         },
         {
           "id": 5,
@@ -188,7 +132,7 @@
       "title": "Al-Riyadh vs Al-Ittihad",
       "slug": "Al-Riyadh-vs-Al-Ittihad",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -201,7 +145,15 @@
         "startTimeIST": "2026-12-17 20:15:00 IST",
         "endTimeIST": "2026-12-17 22:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3130,
