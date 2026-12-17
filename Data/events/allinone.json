@@ -1,5 +1,5 @@
 {
-  "last_updated": "18/12/2026, 1:13:35 am",
+  "last_updated": "18/12/2026, 1:23:51 am",
   "events": [
     {
       "id": 3131,
@@ -176,10 +176,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd",
+          "api": "6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb"
         }
       ]
     },
@@ -498,10 +498,10 @@
       "streams": [
         {
           "id": 1,
-          "title": "CRICFy LIVE",
-          "type": "m3u8",
-          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
-          "api": ""
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hqlyhqimyo/out/v1/ea8db9aabaf6440e88fc46d3dab63689/cenc.mpd",
+          "api": "a63fc4185168d63b5e133e4cf7263405:f56cc85fa302cf206a18077aa025835d"
         }
       ]
     },
@@ -652,6 +652,20 @@
         },
         {
           "id": 2,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "id": 3,
+          "title": "DAZN DE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd",
+          "api": "0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee"
+        },
+        {
+          "id": 4,
           "title": "ESPN DEPORTES - AQ",
           "type": "mpd",
           "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
