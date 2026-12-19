@@ -1,5 +1,5 @@
 {
-  "last_updated": "19/12/2026, 7:00:17 pm",
+  "last_updated": "19/12/2026, 7:20:43 pm",
   "events": [
     {
       "id": 3224,
@@ -463,6 +463,27 @@
       "streams": [
         {
           "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mbokglmsq8/out/v1/dea13204cadb45d1ac9712f00f997e3e/cenc.mpd",
+          "api": "aa223617692d34cd1edc1b470a3eac4f:b9ee36307f21e8dd5a119ce4967aa32a"
+        },
+        {
+          "id": 2,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0b2eu1zgiw/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "api": "6696a128b4b3042500b44ef06878149f:14440d2d1b47de0759d77dd0f3ea0823"
+        },
+        {
+          "id": 3,
+          "title": "DAZN ITALIA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2gz0ljcbmw/out/v1/558a35dba0274d5ea1dae987c06c4d11/cenc.mpd",
+          "api": "6ce3e901f93d90927ef35b5362194291:e10b8ba5c756162decb3cf64e4ad61f5"
+        },
+        {
+          "id": 4,
           "title": "SPORT1 CZ - AQ",
           "type": "mpd",
           "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
