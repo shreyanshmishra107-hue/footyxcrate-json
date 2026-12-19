@@ -1,55 +1,6 @@
 {
-  "last_updated": "19/12/2026, 6:02:41 am",
+  "last_updated": "19/12/2026, 1:16:41 pm",
   "events": [
-    {
-      "id": 3124,
-      "title": "Friday Night SmackDown",
-      "slug": "smackdown",
-      "cat": "Boxing",
-      "status": "live",
-      "event": {
-        "name": "WWE",
-        "category": "Boxing",
-        "type": "Friday Night SmackDown",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
-        "teamA": "SmackDown",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "teamB": "SmackDown",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-        "startTimeIST": "2026-12-19 05:30:17 IST",
-        "endTimeIST": "2026-12-19 08:30:21 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WWE LIVE - AQ",
-          "type": "m3u8",
-          "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "CRICFy WWE",
-          "type": "m3u8",
-          "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "api": ""
-        },
-        {
-          "id": 3,
-          "title": "SD SERVER",
-          "type": "m3u8",
-          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
-          "api": ""
-        },
-        {
-          "id": 4,
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3116,
       "title": "Australia vs New Zealand",
@@ -73,8 +24,8 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "api": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "id": 2,
@@ -94,14 +45,14 @@
           "id": 4,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-          "api": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
+          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
         },
         {
           "id": 5,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "api": ""
         },
         {
@@ -138,7 +89,43 @@
         "startTimeIST": "2026-12-19 13:30:23 IST",
         "endTimeIST": "2026-12-19 21:30:28 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+          "api": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+          "api": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702"
+        },
+        {
+          "id": 3,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "api": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+        },
+        {
+          "id": 4,
+          "title": "SKY CRICKET - AQ",
+          "type": "m3u8",
+          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3174,
@@ -158,7 +145,15 @@
         "startTimeIST": "2026-12-19 13:45:00 IST",
         "endTimeIST": "2026-12-19 17:45:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3125,
@@ -1483,6 +1478,55 @@
           "title": "CRICFy HD",
           "type": "m3u8",
           "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
+          "api": ""
+        }
+      ]
+    },
+    {
+      "id": 3124,
+      "title": "Friday Night SmackDown",
+      "slug": "smackdown",
+      "cat": "Boxing",
+      "status": "upcoming",
+      "event": {
+        "name": "WWE",
+        "category": "Boxing",
+        "type": "Friday Night SmackDown",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "teamA": "SmackDown",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "teamB": "SmackDown",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+        "startTimeIST": "2026-12-26 05:30:37 IST",
+        "endTimeIST": "2026-12-26 08:30:40 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "WWE LIVE - AQ",
+          "type": "m3u8",
+          "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "CRICFy WWE",
+          "type": "m3u8",
+          "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
           "api": ""
         }
       ]
