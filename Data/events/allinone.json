@@ -1,12 +1,12 @@
 {
-  "last_updated": "19/12/2026, 4:20:47 am",
+  "last_updated": "19/12/2026, 6:02:41 am",
   "events": [
     {
       "id": 3124,
       "title": "Friday Night SmackDown",
       "slug": "smackdown",
       "cat": "Boxing",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "WWE",
         "category": "Boxing",
@@ -19,14 +19,43 @@
         "startTimeIST": "2026-12-19 05:30:17 IST",
         "endTimeIST": "2026-12-19 08:30:21 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WWE LIVE - AQ",
+          "type": "m3u8",
+          "link": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "CRICFy WWE",
+          "type": "m3u8",
+          "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 3,
+          "title": "SD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3116,
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
