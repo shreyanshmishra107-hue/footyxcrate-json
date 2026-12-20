@@ -1,5 +1,5 @@
 {
-  "last_updated": "20/12/2026, 7:04:39 am",
+  "last_updated": "20/12/2026, 1:26:43 pm",
   "events": [
     {
       "id": 3116,
@@ -72,90 +72,6 @@
       ]
     },
     {
-      "id": 3173,
-      "title": "Buffalo Bills vs Chicago Bears",
-      "slug": "Buffalo-Bills-vs-Chicago-Bears",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Buffalo Bills",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4414/image",
-        "teamB": "Chicago Bears",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-        "startTimeIST": "2026-12-20 06:50:00 IST",
-        "endTimeIST": "2026-12-20 09:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS 1 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "id": 2,
-          "title": "TSN SPORTS 3 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "id": 3,
-          "title": "TSN SPORTS 5 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "id": 4,
-          "title": "SKY SPORTS MIX - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        }
-      ]
-    },
-    {
-      "id": 3122,
-      "title": "Sri Lanka Women vs Australia Women",
-      "slug": "Sri-Lanka-Women-vs-Australia-Women",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "One Day International Women",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-        "teamA": "Sri Lanka Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187806/image",
-        "teamB": "Australia Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/213117/image",
-        "startTimeIST": "2026-12-20 10:00:37 IST",
-        "endTimeIST": "2026-12-20 18:30:41 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "id": 2,
-          "title": "FANCODE - IN",
-          "type": "m3u8",
-          "link": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO",
-          "api": ""
-        }
-      ]
-    },
-    {
       "id": 3224,
       "title": "South Africa vs England",
       "slug": "South-Africa-vs-England",
@@ -178,15 +94,15 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-          "api": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
+          "api": "589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15"
         },
         {
           "id": 2,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ovsjjv8wm2/out/v1/0c4a71f3e4f645adb2ce50ae4723befe/cenc.mpd",
-          "api": "0ba4b7cb7d1c5e40ae0022539b5805e5:cba9f5a1dd457da91282e9f117ed85eb"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
+          "api": "589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15"
         },
         {
           "id": 3,
@@ -229,7 +145,43 @@
         "startTimeIST": "2026-12-20 13:45:00 IST",
         "endTimeIST": "2026-12-20 17:45:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
+          "api": "04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146"
+        },
+        {
+          "id": 2,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
+          "api": "04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146"
+        },
+        {
+          "id": 3,
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 4,
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3123,
@@ -911,6 +863,166 @@
       "streams": []
     },
     {
+      "id": 3258,
+      "title": "Carolina Panthers vs Cincinnati Bengals",
+      "slug": "Carolina-Panthers-vs-Cincinnati-Bengals",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Carolina Panthers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4415/image",
+        "teamB": "Cincinnati Bengals",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4416/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3259,
+      "title": "Green Bay Packers vs Miami Dolphins",
+      "slug": "Green-Bay-Packers-vs-Miami-Dolphins",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Green Bay Packers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4420/image",
+        "teamB": "Miami Dolphins",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4287/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3260,
+      "title": "Houston Texans vs Jacksonville Jaguars",
+      "slug": "Houston-Texans-vs-Jacksonville-Jaguars",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Houston Texans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4324/image",
+        "teamB": "Jacksonville Jaguars",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4386/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3261,
+      "title": "New York Giants vs Cleveland Browns",
+      "slug": "New-York-Giants-vs-Cleveland-Browns",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "New York Giants",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
+        "teamB": "Cleveland Browns",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3262,
+      "title": "Pittsburgh Steelers vs Baltimore Ravens",
+      "slug": "Pittsburgh-Steelers-vs-Baltimore-Ravens",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Pittsburgh Steelers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4345/image",
+        "teamB": "Baltimore Ravens",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4413/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3263,
+      "title": "Tampa Bay Buccaneers vs New Orleans Saints",
+      "slug": "Tampa-Bay-Buccaneers-vs-New-Orleans-Saints",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Tampa Bay Buccaneers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4388/image",
+        "teamB": "New Orleans Saints",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4425/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3264,
+      "title": "Tennessee Titans vs Indianapolis Colts",
+      "slug": "Tennessee-Titans-vs-Indianapolis-Colts",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Tennessee Titans",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4431/image",
+        "teamB": "Indianapolis Colts",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4421/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3265,
+      "title": "Washington Commanders vs Atlanta Falcons",
+      "slug": "Washington-Commanders-vs-Atlanta-Falcons",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Washington Commanders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
+        "teamB": "Atlanta Falcons",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
+        "startTimeIST": "2026-12-20 23:30:00 IST",
+        "endTimeIST": "2026-12-21 02:30:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 3253,
       "title": "FC Schalke 04 vs Borussia M'gladbach",
       "slug": "FC-Schalke-04-vs-Borussia-M'gladbach",
@@ -1011,6 +1123,66 @@
       "streams": []
     },
     {
+      "id": 3266,
+      "title": "Arizona Cardinals vs New York Jets",
+      "slug": "Arizona-Cardinals-vs-New-York-Jets",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Arizona Cardinals",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
+        "teamB": "New York Jets",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
+        "startTimeIST": "2026-12-21 02:35:00 IST",
+        "endTimeIST": "2026-12-21 05:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3267,
+      "title": "Las Vegas Raiders vs Denver Broncos",
+      "slug": "Las-Vegas-Raiders-vs-Denver-Broncos",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Las Vegas Raiders",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
+        "teamB": "Denver Broncos",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
+        "startTimeIST": "2026-12-21 02:55:00 IST",
+        "endTimeIST": "2026-12-21 05:55:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3268,
+      "title": "Los Angeles Rams vs Dallas Cowboys",
+      "slug": "Los-Angeles-Rams-vs-Dallas-Cowboys",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Los Angeles Rams",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
+        "teamB": "Dallas Cowboys",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
+        "startTimeIST": "2026-12-21 02:55:00 IST",
+        "endTimeIST": "2026-12-21 05:55:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 3120,
       "title": "New Zealand Women vs Bangladesh Women",
       "slug": "New-Zealand-Women-vs-Bangladesh-Women",
@@ -1051,6 +1223,26 @@
           "api": ""
         }
       ]
+    },
+    {
+      "id": 3269,
+      "title": "Minnesota Vikings vs Detroit Lions",
+      "slug": "Minnesota-Vikings-vs-Detroit-Lions",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Minnesota Vikings",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
+        "teamB": "Detroit Lions",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
+        "startTimeIST": "2026-12-21 06:50:00 IST",
+        "endTimeIST": "2026-12-21 09:50:00 IST"
+      },
+      "streams": []
     },
     {
       "id": 3127,
