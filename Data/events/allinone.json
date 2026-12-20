@@ -1,5 +1,5 @@
 {
-  "last_updated": "21/12/2026, 3:13:54 am",
+  "last_updated": "21/12/2026, 3:24:10 am",
   "events": [
     {
       "id": 3255,
@@ -835,34 +835,6 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
-    },
-    {
-      "id": 3254,
-      "title": "PSV Eindhoven vs PEC Zwolle",
-      "slug": "PSV-Eindhoven-vs-PEC-Zwolle",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "VriendenLoterij Eredivisie",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "teamA": "PSV Eindhoven",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2952/image",
-        "teamB": "PEC Zwolle",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2971/image",
-        "startTimeIST": "2026-12-21 00:30:00 IST",
-        "endTimeIST": "2026-12-21 02:50:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "SportDigital Fussball",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ]
     }
   ]
 }
