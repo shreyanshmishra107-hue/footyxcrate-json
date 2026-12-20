@@ -1,54 +1,12 @@
 {
-  "last_updated": "20/12/2026, 4:20:30 am",
+  "last_updated": "20/12/2026, 7:04:39 am",
   "events": [
-    {
-      "id": 3172,
-      "title": "Philadelphia Eagles vs Seattle Seahawks",
-      "slug": "Philadelphia-Eagles-vs-Seattle-Seahawks",
-      "cat": "American football",
-      "status": "live",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Philadelphia Eagles",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4428/image",
-        "teamB": "Seattle Seahawks",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4430/image",
-        "startTimeIST": "2026-12-20 03:30:00 IST",
-        "endTimeIST": "2026-12-20 06:30:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS 1 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "id": 2,
-          "title": "TSN SPORTS 3 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "id": 3,
-          "title": "SKY SPORTS MIX - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
-        }
-      ]
-    },
     {
       "id": 3116,
       "title": "Australia vs New Zealand",
       "slug": "Australia-vs-New-Zealand",
       "cat": "Cricket",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Cricket",
         "category": "Cricket",
@@ -66,8 +24,8 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
         },
         {
           "id": 2,
@@ -87,8 +45,8 @@
           "id": 4,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd",
-          "api": "dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
         },
         {
           "id": 5,
@@ -118,7 +76,7 @@
       "title": "Buffalo Bills vs Chicago Bears",
       "slug": "Buffalo-Bills-vs-Chicago-Bears",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -131,7 +89,36 @@
         "startTimeIST": "2026-12-20 06:50:00 IST",
         "endTimeIST": "2026-12-20 09:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "TSN SPORTS 1 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "id": 2,
+          "title": "TSN SPORTS 3 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "id": 3,
+          "title": "TSN SPORTS 5 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        },
+        {
+          "id": 4,
+          "title": "SKY SPORTS MIX - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "api": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0"
+        }
+      ]
     },
     {
       "id": 3122,
