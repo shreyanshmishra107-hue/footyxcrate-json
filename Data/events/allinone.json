@@ -1,76 +1,6 @@
 {
-  "last_updated": "20/12/2026, 1:31:51 pm",
+  "last_updated": "20/12/2026, 7:32:15 pm",
   "events": [
-    {
-      "id": 3116,
-      "title": "Australia vs New Zealand",
-      "slug": "Australia-vs-New-Zealand",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Trans-Tasman Trophy",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
-        "teamA": "Australia",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-        "teamB": "New Zealand",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-        "startTimeIST": "2026-12-20 06:00:56 IST",
-        "endTimeIST": "2026-12-20 14:30:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
-          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
-        },
-        {
-          "id": 2,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
-        },
-        {
-          "id": 3,
-          "title": "FANCODE - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
-        },
-        {
-          "id": 4,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
-          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
-        },
-        {
-          "id": 5,
-          "title": "TAPMAD - AQ",
-          "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "api": ""
-        },
-        {
-          "id": 6,
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 7,
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3224,
       "title": "South Africa vs England",
@@ -120,62 +50,13 @@
         },
         {
           "id": 5,
-          "title": "TAPMAD - AQ",
+          "title": "EUROSPORT HD",
           "type": "m3u8",
-          "link": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3175,
-      "title": "Perth Scorchers vs Hobart Hurricanes",
-      "slug": "Perth-Scorchers-vs-Hobart-Hurricanes",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Big Bash League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-        "teamA": "Perth Scorchers",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/187735/image",
-        "teamB": "Hobart Hurricanes",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187759/image",
-        "startTimeIST": "2026-12-20 13:45:00 IST",
-        "endTimeIST": "2026-12-20 17:45:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
-          "api": "04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146"
-        },
-        {
-          "id": 2,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd",
-          "api": "04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146"
-        },
-        {
-          "id": 3,
-          "title": "TEN SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "link": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
           "api": ""
         },
         {
-          "id": 4,
-          "title": "PTV SPORTS HD",
-          "type": "m3u8",
-          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 5,
+          "id": 6,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
           "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
@@ -184,100 +65,11 @@
       ]
     },
     {
-      "id": 3123,
-      "title": "Women's U19 Asia Cup",
-      "slug": "women-u19-asia-cup",
-      "cat": "Cricket",
-      "status": "upcoming",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Women's U19 Asia Cup",
-        "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "teamA": "Asia Cup",
-        "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "teamB": "Asia Cup",
-        "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",
-        "startTimeIST": "2026-12-20 14:30:47 IST",
-        "endTimeIST": "2026-12-20 19:30:51 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "WILLOW - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
-          "api": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
-        },
-        {
-          "id": 2,
-          "title": "STARZPLAY - AQ",
-          "type": "mpd",
-          "link": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
-          "api": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9"
-        },
-        {
-          "id": 3,
-          "title": "WILLOW - ALT",
-          "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
-          "api": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1"
-        },
-        {
-          "id": 4,
-          "title": "SonyLiv",
-          "type": "m3u8",
-          "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
-          "api": ""
-        }
-      ]
-    },
-    {
-      "id": 3225,
-      "title": "NEC Nijmegen vs ADO Den Haag",
-      "slug": "NEC-Nijmegen-vs-ADO-Den-Haag",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "VriendenLoterij Eredivisie",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",
-        "teamA": "NEC Nijmegen",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2962/image",
-        "teamB": "ADO Den Haag",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2966/image",
-        "startTimeIST": "2026-12-20 16:45:00 IST",
-        "endTimeIST": "2026-12-20 19:05:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3226,
-      "title": "Fiorentina vs Bologna",
-      "slug": "Fiorentina-vs-Bologna",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Serie A",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",
-        "teamA": "Fiorentina",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2693/image",
-        "teamB": "Bologna",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2685/image",
-        "startTimeIST": "2026-12-20 17:00:00 IST",
-        "endTimeIST": "2026-12-20 19:20:00 IST"
-      },
-      "streams": []
-    },
-    {
       "id": 3227,
       "title": "1. FC Heidenheim vs Eintracht Braunschweig",
       "slug": "1.-FC-Heidenheim-vs-Eintracht-Braunschweig",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -290,14 +82,22 @@
         "startTimeIST": "2026-12-20 18:00:00 IST",
         "endTimeIST": "2026-12-20 20:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SKY BUNDESLIGA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd",
+          "api": "42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e"
+        }
+      ]
     },
     {
       "id": 3228,
       "title": "Darmstadt 98 vs SpVgg Greuther Fürth",
       "slug": "Darmstadt-98-vs-SpVgg-Greuther-Fürth",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -310,14 +110,22 @@
         "startTimeIST": "2026-12-20 18:00:00 IST",
         "endTimeIST": "2026-12-20 20:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SKY BUNDESLIGA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1/84544ed7c3b04cf08fe395708cfcedc6/cenc.mpd",
+          "api": "f38ce843871b3e5aa97b8461a093a424:b51d62eeec9c136513c12ea7ec291f6f"
+        }
+      ]
     },
     {
       "id": 3229,
       "title": "Hannover 96 vs 1. FC Kaiserslautern",
       "slug": "Hannover-96-vs-1.-FC-Kaiserslautern",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -330,14 +138,22 @@
         "startTimeIST": "2026-12-20 18:00:00 IST",
         "endTimeIST": "2026-12-20 20:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "SKY BUNDESLIGA - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1/33ce68a8d21949da84e49f2695e51980/cenc.mpd",
+          "api": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966"
+        }
+      ]
     },
     {
       "id": 3230,
       "title": "Albacete Balompié vs Mallorca",
       "slug": "Albacete-Balompié-vs-Mallorca",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -350,14 +166,22 @@
         "startTimeIST": "2026-12-20 18:30:00 IST",
         "endTimeIST": "2026-12-20 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "mpd",
+          "link": "https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+          "api": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+        }
+      ]
     },
     {
       "id": 3231,
       "title": "Rayo Vallecano vs Málaga CF",
       "slug": "Rayo-Vallecano-vs-Málaga-CF",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -370,14 +194,36 @@
         "startTimeIST": "2026-12-20 18:30:00 IST",
         "endTimeIST": "2026-12-20 20:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "DAZN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxfoooobra/out/v1/8b97f58300ae4ffeb0e3330b3b223bbe/cenc.mpd",
+          "api": "6cbfdcc1f1b891383d1b4799b2e855ae:b77e9ec06fc019d88fc04f66fba940e1"
+        },
+        {
+          "id": 2,
+          "title": "PREMIER SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "api": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f"
+        },
+        {
+          "id": 3,
+          "title": "beIN ENGLISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "api": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8"
+        }
+      ]
     },
     {
       "id": 3232,
       "title": "Samsunspor vs Gaziantep FK",
       "slug": "Samsunspor-vs-Gaziantep-FK",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -397,7 +243,7 @@
       "title": "Feyenoord vs FC Twente",
       "slug": "Feyenoord-vs-FC-Twente",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -417,7 +263,7 @@
       "title": "SC Cambuur vs FC Groningen",
       "slug": "SC-Cambuur-vs-FC-Groningen",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -437,7 +283,7 @@
       "title": "Brighton & Hove Albion vs Ipswich Town",
       "slug": "Brighton-&-Hove-Albion-vs-Ipswich-Town",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -450,14 +296,22 @@
         "startTimeIST": "2026-12-20 19:30:00 IST",
         "endTimeIST": "2026-12-20 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h24rdrf5ux/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "api": "78cc1f08a5f94574ca84abb88bc7d201:31001ed9575073032a4c452886335e61"
+        }
+      ]
     },
     {
       "id": 3236,
       "title": "Nottingham Forest vs Everton",
       "slug": "Nottingham-Forest-vs-Everton",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -470,14 +324,22 @@
         "startTimeIST": "2026-12-20 19:30:00 IST",
         "endTimeIST": "2026-12-20 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "api": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298"
+        }
+      ]
     },
     {
       "id": 3237,
       "title": "Sunderland vs Crystal Palace",
       "slug": "Sunderland-vs-Crystal-Palace",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -490,14 +352,22 @@
         "startTimeIST": "2026-12-20 19:30:00 IST",
         "endTimeIST": "2026-12-20 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p0ih8c3fxa/out/v1/07d94e5695564616bc21118f294f6cc7/cenc.mpd",
+          "api": "63f741bc3a15ad8024c1d685df231507:91c2a746e9d534fbad04bad7a5436f70"
+        }
+      ]
     },
     {
       "id": 3238,
       "title": "Torino vs Cagliari",
       "slug": "Torino-vs-Cagliari",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -510,14 +380,29 @@
         "startTimeIST": "2026-12-20 19:30:00 IST",
         "endTimeIST": "2026-12-20 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzbvzxfots/out/v1/fb6f40bcea374be386c68d3a3fd35f9b/cenc.mpd",
+          "api": "9bbce01bb820de0b3d838f54656abca5:555408afa7ecbe3f56c48875e065e45f"
+        },
+        {
+          "id": 2,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aj5mtq9qix/out/v1/a8645e4080344c53b38dc66983651d99/cenc.mpd",
+          "api": "11816620a8ad84c3d9433102a12e8fd7:b74ea69c1a14d5117c55c1d2a6b605ca"
+        }
+      ]
     },
     {
       "id": 3239,
       "title": "Venezia vs Monza",
       "slug": "Venezia-vs-Monza",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -530,7 +415,22 @@
         "startTimeIST": "2026-12-20 19:30:00 IST",
         "endTimeIST": "2026-12-20 21:50:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "PARAMOUNT+ - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p4vv9tfoeb/out/v1/11a9dd5ccc6c436691a2bd79933fb3a0/cenc.mpd",
+          "api": "9ef6b702f0f96ad957cc088caacf37ee:265680536d347d9b29d5bfda186b4339"
+        },
+        {
+          "id": 2,
+          "title": "FUBO SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9dcvgn4vto/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd",
+          "api": "c97859fbdcb9a57c328157390bebfc34:8275bef0d478421c6aa940134b74be37"
+        }
+      ]
     },
     {
       "id": 3240,
@@ -550,7 +450,15 @@
         "startTimeIST": "2026-12-20 20:00:00 IST",
         "endTimeIST": "2026-12-20 22:20:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "CRICFy LIVE",
+          "type": "m3u8",
+          "link": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+          "api": ""
+        }
+      ]
     },
     {
       "id": 3118,
@@ -1220,6 +1128,76 @@
           "title": "SonyLiv",
           "type": "m3u8",
           "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
+          "api": ""
+        }
+      ]
+    },
+    {
+      "id": 3116,
+      "title": "Australia vs New Zealand",
+      "slug": "Australia-vs-New-Zealand",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Trans-Tasman Trophy",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+        "teamA": "Australia",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+        "teamB": "New Zealand",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+        "startTimeIST": "2026-12-21 06:00:18 IST",
+        "endTimeIST": "2026-12-21 14:30:21 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "WILLOW - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+        },
+        {
+          "id": 2,
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "api": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
+        },
+        {
+          "id": 3,
+          "title": "FANCODE - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "api": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6"
+        },
+        {
+          "id": 4,
+          "title": "WILLOW - ALT",
+          "type": "mpd",
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
+          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+        },
+        {
+          "id": 5,
+          "title": "TAPMAD - AQ",
+          "type": "m3u8",
+          "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "api": ""
+        },
+        {
+          "id": 6,
+          "title": "TEN SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "api": ""
+        },
+        {
+          "id": 7,
+          "title": "PTV SPORTS HD",
+          "type": "m3u8",
+          "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "api": ""
         }
       ]
