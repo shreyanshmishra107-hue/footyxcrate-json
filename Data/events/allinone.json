@@ -1,5 +1,5 @@
 {
-  "last_updated": "21/12/2026, 6:22:51 am",
+  "last_updated": "21/12/2026, 6:27:57 am",
   "events": [
     {
       "id": 3120,
@@ -634,62 +634,6 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
-    },
-    {
-      "id": 3267,
-      "title": "Las Vegas Raiders vs Denver Broncos",
-      "slug": "Las-Vegas-Raiders-vs-Denver-Broncos",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Las Vegas Raiders",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4390/image",
-        "teamB": "Denver Broncos",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4418/image",
-        "startTimeIST": "2026-12-21 02:55:00 IST",
-        "endTimeIST": "2026-12-21 05:55:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        }
-      ]
-    },
-    {
-      "id": 3268,
-      "title": "Los Angeles Rams vs Dallas Cowboys",
-      "slug": "Los-Angeles-Rams-vs-Dallas-Cowboys",
-      "cat": "American football",
-      "status": "ended",
-      "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Los Angeles Rams",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4387/image",
-        "teamB": "Dallas Cowboys",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4392/image",
-        "startTimeIST": "2026-12-21 02:55:00 IST",
-        "endTimeIST": "2026-12-21 05:55:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "SporTV BR - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "api": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        }
-      ]
     }
   ]
 }
