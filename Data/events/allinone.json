@@ -1,167 +1,12 @@
 {
-  "last_updated": "21/12/2026, 8:17:17 pm",
+  "last_updated": "22/12/2026, 4:23:28 am",
   "events": [
-    {
-      "id": 3271,
-      "title": "Al-Riyadh vs Al-Hilal",
-      "slug": "Al-Riyadh-vs-Al-Hilal",
-      "cat": "Football",
-      "status": "live",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Riyadh",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-        "teamB": "Al-Hilal",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-        "startTimeIST": "2026-12-21 20:15:00 IST",
-        "endTimeIST": "2026-12-21 22:35:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "DAZN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd",
-          "api": "70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090"
-        },
-        {
-          "id": 2,
-          "title": "FOX SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "api": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        }
-      ]
-    },
-    {
-      "id": 3272,
-      "title": "Al-Ittihad vs Al-Shabab",
-      "slug": "Al-Ittihad-vs-Al-Shabab",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Saudi Pro League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-        "teamA": "Al-Ittihad",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-        "teamB": "Al-Shabab",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/34313/image",
-        "startTimeIST": "2026-12-21 22:30:00 IST",
-        "endTimeIST": "2026-12-22 00:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3273,
-      "title": "Trabzonspor vs Kocaelispor",
-      "slug": "Trabzonspor-vs-Kocaelispor",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Trendyol Süper Lig",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",
-        "teamA": "Trabzonspor",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-        "teamB": "Kocaelispor",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3065/image",
-        "startTimeIST": "2026-12-21 22:30:00 IST",
-        "endTimeIST": "2026-12-22 00:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3274,
-      "title": "Rio Ave vs Benfica",
-      "slug": "Rio-Ave-vs-Benfica",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Liga Portugal Betclic",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "teamA": "Rio Ave",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/3036/image",
-        "teamB": "Benfica",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3006/image",
-        "startTimeIST": "2026-12-22 00:15:00 IST",
-        "endTimeIST": "2026-12-22 02:35:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3275,
-      "title": "Celta Fortuna vs CD Eldense",
-      "slug": "Celta-Fortuna-vs-CD-Eldense",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "LaLiga 2",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
-        "teamA": "Celta Fortuna",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/24336/image",
-        "teamB": "CD Eldense",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/47321/image",
-        "startTimeIST": "2026-12-22 01:00:00 IST",
-        "endTimeIST": "2026-12-22 03:20:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3276,
-      "title": "Athletic Club vs Real Betis",
-      "slug": "Athletic-Club-vs-Real-Betis",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "LaLiga",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
-        "teamA": "Athletic Club",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/2825/image",
-        "teamB": "Real Betis",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/2816/image",
-        "startTimeIST": "2026-12-22 01:30:00 IST",
-        "endTimeIST": "2026-12-22 03:50:00 IST"
-      },
-      "streams": []
-    },
-    {
-      "id": 3277,
-      "title": "Chelsea vs Aston Villa",
-      "slug": "Chelsea-vs-Aston-Villa",
-      "cat": "Football",
-      "status": "upcoming",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Premier League",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-        "teamA": "Chelsea",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/38/image",
-        "teamB": "Aston Villa",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/40/image",
-        "startTimeIST": "2026-12-22 01:30:00 IST",
-        "endTimeIST": "2026-12-22 03:50:00 IST"
-      },
-      "streams": []
-    },
     {
       "id": 3278,
       "title": "Famalicão vs FC Porto",
       "slug": "Famalicão-vs-FC-Porto",
       "cat": "Football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "Football",
         "category": "Football",
@@ -174,7 +19,36 @@
         "startTimeIST": "2026-12-22 02:15:00 IST",
         "endTimeIST": "2026-12-22 04:35:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "D SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
+          "api": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
+        },
+        {
+          "id": 2,
+          "title": "beIN SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
+        },
+        {
+          "id": 3,
+          "title": "beIN SPANISH - AQ",
+          "type": "mpd",
+          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
+        },
+        {
+          "id": 4,
+          "title": "SportDigital FussBall",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        }
+      ]
     },
     {
       "id": 3127,
