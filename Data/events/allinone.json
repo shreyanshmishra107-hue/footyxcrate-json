@@ -1,55 +1,6 @@
 {
-  "last_updated": "21/12/2026, 6:27:57 am",
+  "last_updated": "21/12/2026, 12:01:24 pm",
   "events": [
-    {
-      "id": 3120,
-      "title": "New Zealand Women vs Bangladesh Women",
-      "slug": "New-Zealand-Women-vs-Bangladesh-Women",
-      "cat": "Cricket",
-      "status": "live",
-      "event": {
-        "name": "Cricket",
-        "category": "Cricket",
-        "type": "Twenty20 International Women",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-        "teamA": "New Zealand Women",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-        "teamB": "Bangladesh Women",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-        "startTimeIST": "2026-12-21 03:30:46 IST",
-        "endTimeIST": "2026-12-21 11:30:50 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TNT SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
-        },
-        {
-          "id": 2,
-          "title": "SonyLiv",
-          "type": "m3u8",
-          "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
-          "api": ""
-        },
-        {
-          "id": 3,
-          "title": "TNT SPORTS 2 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-          "api": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b"
-        },
-        {
-          "id": 4,
-          "title": "TNT SPORTS 4 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "api": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
-        }
-      ]
-    },
     {
       "id": 3116,
       "title": "Australia vs New Zealand",
@@ -73,8 +24,8 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
-          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
+          "api": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
         },
         {
           "id": 2,
@@ -94,8 +45,8 @@
           "id": 4,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1/1870849319d44fdeb3697ac0483f0c76/cenc.mpd",
-          "api": "76463fd75b8d08b81c383d2d0edc6734:d372a1ed6e756d97011056fff102f251"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xpbn7rbg96/out/v1/c0b5816b8776464a99dfcfa26cf6dda4/cenc.mpd",
+          "api": "27e083ef98a45cda55bb4f4b81c9f771:20a8d0e14748b2e334f087298f23d73e"
         },
         {
           "id": 5,
@@ -121,67 +72,24 @@
       ]
     },
     {
-      "id": 3269,
-      "title": "Minnesota Vikings vs Detroit Lions",
-      "slug": "Minnesota-Vikings-vs-Detroit-Lions",
-      "cat": "American football",
+      "id": 3279,
+      "title": "Melbourne Stars vs Brisbane Heat",
+      "slug": "Melbourne-Stars-vs-Brisbane-Heat",
+      "cat": "Cricket",
       "status": "upcoming",
       "event": {
-        "name": "American football",
-        "category": "American football",
-        "type": "NFL",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-        "teamA": "Minnesota Vikings",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/4423/image",
-        "teamB": "Detroit Lions",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/4419/image",
-        "startTimeIST": "2026-12-21 06:50:00 IST",
-        "endTimeIST": "2026-12-21 09:50:00 IST"
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Big Bash League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "teamA": "Melbourne Stars",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+        "teamB": "Brisbane Heat",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+        "startTimeIST": "2026-12-21 13:45:00 IST",
+        "endTimeIST": "2026-12-21 17:45:00 IST"
       },
-      "streams": [
-        {
-          "id": 1,
-          "title": "TSN SPORTS 1 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
-        },
-        {
-          "id": 2,
-          "title": "TSN SPORTS 3 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
-        },
-        {
-          "id": 3,
-          "title": "TSN SPORTS 4 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
-        },
-        {
-          "id": 4,
-          "title": "TSN SPORTS 5 - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "id": 5,
-          "title": "SporTV BR - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
-          "api": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3"
-        },
-        {
-          "id": 6,
-          "title": "SKY TOP EVENT - AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "api": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901"
-        }
-      ]
+      "streams": []
     },
     {
       "id": 3271,
@@ -379,6 +287,46 @@
       ]
     },
     {
+      "id": 3282,
+      "title": "Kansas City Chiefs vs New England Patriots",
+      "slug": "Kansas-City-Chiefs-vs-New-England-Patriots",
+      "cat": "American football",
+      "status": "upcoming",
+      "event": {
+        "name": "American football",
+        "category": "American football",
+        "type": "NFL",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+        "teamA": "Kansas City Chiefs",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/4422/image",
+        "teamB": "New England Patriots",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4424/image",
+        "startTimeIST": "2026-12-22 06:45:00 IST",
+        "endTimeIST": "2026-12-22 09:45:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3280,
+      "title": "Sydney Sixers vs Melbourne Renegades",
+      "slug": "Sydney-Sixers-vs-Melbourne-Renegades",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "Big Bash League",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+        "teamA": "Sydney Sixers",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/187764/image",
+        "teamB": "Melbourne Renegades",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187761/image",
+        "startTimeIST": "2026-12-22 13:45:00 IST",
+        "endTimeIST": "2026-12-22 17:45:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 3126,
       "title": "South Africa Women vs India Women",
       "slug": "South-Africa-Women-vs-India-Women",
@@ -480,6 +428,41 @@
           "type": "mpd",
           "link": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd",
           "api": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1"
+        }
+      ]
+    },
+    {
+      "id": 3120,
+      "title": "New Zealand Women vs Bangladesh Women",
+      "slug": "New-Zealand-Women-vs-Bangladesh-Women",
+      "cat": "Cricket",
+      "status": "upcoming",
+      "event": {
+        "name": "Cricket",
+        "category": "Cricket",
+        "type": "One day International Women",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+        "teamA": "New Zealand Women",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+        "teamB": "Bangladesh Women",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+        "startTimeIST": "2026-12-23 03:30:29 IST",
+        "endTimeIST": "2026-12-23 11:30:34 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "TNT SPORTS - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "api": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
+        },
+        {
+          "id": 2,
+          "title": "SonyLiv",
+          "type": "m3u8",
+          "link": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
+          "api": ""
         }
       ]
     },
