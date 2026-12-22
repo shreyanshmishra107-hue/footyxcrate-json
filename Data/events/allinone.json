@@ -1,47 +1,12 @@
 {
-  "last_updated": "22/12/2026, 4:38:48 am",
+  "last_updated": "22/12/2026, 9:04:16 am",
   "events": [
-    {
-      "id": 3127,
-      "title": "Monday Night RAW",
-      "slug": "wwe-raw",
-      "cat": "Boxing",
-      "status": "upcoming",
-      "event": {
-        "name": "WWE",
-        "category": "Boxing",
-        "type": "Monday Night RAW",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
-        "teamA": "WWE RAW",
-        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
-        "teamB": "WWE RAW",
-        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
-        "startTimeIST": "2026-12-22 05:30:26 IST",
-        "endTimeIST": "2026-12-22 08:30:29 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "HD SERVER",
-          "type": "m3u8",
-          "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-          "api": ""
-        },
-        {
-          "id": 2,
-          "title": "CRICFy HD",
-          "type": "m3u8",
-          "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
-          "api": ""
-        }
-      ]
-    },
     {
       "id": 3282,
       "title": "Kansas City Chiefs vs New England Patriots",
       "slug": "Kansas-City-Chiefs-vs-New-England-Patriots",
       "cat": "American football",
-      "status": "upcoming",
+      "status": "live",
       "event": {
         "name": "American football",
         "category": "American football",
@@ -54,7 +19,36 @@
         "startTimeIST": "2026-12-22 06:45:00 IST",
         "endTimeIST": "2026-12-22 09:45:00 IST"
       },
-      "streams": []
+      "streams": [
+        {
+          "id": 1,
+          "title": "TSN SPORTS 1 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "api": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d"
+        },
+        {
+          "id": 2,
+          "title": "TSN SPORTS 3 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "api": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+        },
+        {
+          "id": 3,
+          "title": "TSN SPORTS 4 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "api": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7"
+        },
+        {
+          "id": 4,
+          "title": "TSN SPORTS 5 - AQ",
+          "type": "mpd",
+          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "api": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
+        }
+      ]
     },
     {
       "id": 3280,
@@ -182,6 +176,66 @@
       ]
     },
     {
+      "id": 3284,
+      "title": "Sporting Braga vs Académico Viseu FC",
+      "slug": "Sporting-Braga-vs-Académico-Viseu-FC",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Liga Portugal Betclic",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "teamA": "Sporting Braga",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/2999/image",
+        "teamB": "Académico Viseu FC",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/3022/image",
+        "startTimeIST": "2026-12-23 00:15:00 IST",
+        "endTimeIST": "2026-12-23 02:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3285,
+      "title": "Mansfield Town vs Leyton Orient",
+      "slug": "Mansfield-Town-vs-Leyton-Orient",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "League One",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",
+        "teamA": "Mansfield Town",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/70/image",
+        "teamB": "Leyton Orient",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/83/image",
+        "startTimeIST": "2026-12-23 01:15:00 IST",
+        "endTimeIST": "2026-12-23 03:35:00 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3286,
+      "title": "Sporting CP vs Estoril Praia",
+      "slug": "Sporting-CP-vs-Estoril-Praia",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Liga Portugal Betclic",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+        "teamA": "Sporting CP",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+        "teamB": "Estoril Praia",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/4500/image",
+        "startTimeIST": "2026-12-23 02:15:00 IST",
+        "endTimeIST": "2026-12-23 04:35:00 IST"
+      },
+      "streams": []
+    },
+    {
       "id": 3120,
       "title": "New Zealand Women vs Bangladesh Women",
       "slug": "New-Zealand-Women-vs-Bangladesh-Women",
@@ -233,6 +287,26 @@
         "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
         "startTimeIST": "2026-12-23 18:00:54 IST",
         "endTimeIST": "2026-12-23 22:00:58 IST"
+      },
+      "streams": []
+    },
+    {
+      "id": 3287,
+      "title": "Al-Ahli vs Al-Nassr",
+      "slug": "Al-Ahli-vs-Al-Nassr",
+      "cat": "Football",
+      "status": "upcoming",
+      "event": {
+        "name": "Football",
+        "category": "Football",
+        "type": "Saudi Super Cup",
+        "logo": "https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",
+        "teamA": "Al-Ahli",
+        "teamAFlag": "https://img.sofascore.com/api/v1/team/34469/image",
+        "teamB": "Al-Nassr",
+        "teamBFlag": "https://img.sofascore.com/api/v1/team/23400/image",
+        "startTimeIST": "2026-12-23 21:30:00 IST",
+        "endTimeIST": "2026-12-23 23:50:00 IST"
       },
       "streams": []
     },
@@ -419,6 +493,41 @@
       ]
     },
     {
+      "id": 3127,
+      "title": "Monday Night RAW",
+      "slug": "wwe-raw",
+      "cat": "Boxing",
+      "status": "upcoming",
+      "event": {
+        "name": "WWE",
+        "category": "Boxing",
+        "type": "Monday Night RAW",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/WWE_Logo.svg/2243px-WWE_Logo.svg.png",
+        "teamA": "WWE RAW",
+        "teamAFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+        "teamB": "WWE RAW",
+        "teamBFlag": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFW9zq6aPTeuXAbR_LN5vEH39CQlgUwbf9htaAx9-D4oupUZ-ocumYl3T_Kkp6Crzq1rUzGf83Ps4jnJzkLD6XlNh1CW9WjsgdhneuImqgaPDw7UekEqax_YdnYynNmyfmWTxVZ599JunK1yoA5ErRmJBe0fCos9fHoNwIYmOAwgenJizk5e0nhHHPnkM/s1600/20250317_175451.jpg",
+        "startTimeIST": "2026-12-29 05:30:16 IST",
+        "endTimeIST": "2026-12-29 08:30:20 IST"
+      },
+      "streams": [
+        {
+          "id": 1,
+          "title": "HD SERVER",
+          "type": "m3u8",
+          "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+          "api": ""
+        },
+        {
+          "id": 2,
+          "title": "CRICFy HD",
+          "type": "m3u8",
+          "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?",
+          "api": ""
+        }
+      ]
+    },
+    {
       "id": 3128,
       "title": "Yair Rodriguez vs Steve Garcia",
       "slug": "Yair-Rodriguez-vs-Steve-Garcia",
@@ -437,55 +546,6 @@
         "endTimeIST": "2027-01-17 11:25:22 IST"
       },
       "streams": []
-    },
-    {
-      "id": 3278,
-      "title": "Famalicão vs FC Porto",
-      "slug": "Famalicão-vs-FC-Porto",
-      "cat": "Football",
-      "status": "ended",
-      "event": {
-        "name": "Football",
-        "category": "Football",
-        "type": "Liga Portugal Betclic",
-        "logo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-        "teamA": "Famalicão",
-        "teamAFlag": "https://img.sofascore.com/api/v1/team/49531/image",
-        "teamB": "FC Porto",
-        "teamBFlag": "https://img.sofascore.com/api/v1/team/3002/image",
-        "startTimeIST": "2026-12-22 02:15:00 IST",
-        "endTimeIST": "2026-12-22 04:35:00 IST"
-      },
-      "streams": [
-        {
-          "id": 1,
-          "title": "D SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "api": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504"
-        },
-        {
-          "id": 2,
-          "title": "beIN SPORTS - AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "api": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe"
-        },
-        {
-          "id": 3,
-          "title": "beIN SPANISH - AQ",
-          "type": "mpd",
-          "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "api": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c"
-        },
-        {
-          "id": 4,
-          "title": "SportDigital FussBall",
-          "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "api": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
-        }
-      ]
     }
   ]
 }
