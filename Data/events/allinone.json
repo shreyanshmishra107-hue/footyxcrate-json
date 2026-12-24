@@ -1,5 +1,5 @@
 {
-  "last_updated": "24/12/2026, 1:27:50 pm",
+  "last_updated": "24/12/2026, 1:38:06 pm",
   "events": [
     {
       "id": 3315,
@@ -52,46 +52,39 @@
           "id": 1,
           "title": "WILLOW - AQ",
           "type": "mpd",
-          "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+          "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "api": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
         },
         {
           "id": 2,
           "title": "WILLOW - ALT",
           "type": "mpd",
-          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "api": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+          "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "api": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
         },
         {
           "id": 3,
-          "title": "SKY CRICKET - AQ",
-          "type": "m3u8",
-          "link": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "api": ""
-        },
-        {
-          "id": 4,
           "title": "TEN SPORTS HD",
           "type": "m3u8",
           "link": "https://live.msnetworks.net/ten-sports/master.m3u8",
           "api": ""
         },
         {
-          "id": 5,
+          "id": 4,
           "title": "PTV SPORTS HD",
           "type": "m3u8",
           "link": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "api": ""
         },
         {
-          "id": 6,
+          "id": 5,
           "title": "TAPMAD - AQ",
           "type": "m3u8",
           "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "api": ""
         },
         {
-          "id": 7,
+          "id": 6,
           "title": "SandBrix HD",
           "type": "m3u8",
           "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
